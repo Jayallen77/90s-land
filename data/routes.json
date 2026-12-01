@@ -564,7 +564,7 @@
     "type": "highlights",
     "path": "/archive/objects/",
     "title": "The object archive",
-    "summary": "69 objects, interfaces, and recreations from the 1990s.",
+    "summary": "70 objects, interfaces, and recreations from the 1990s.",
     "tags": [
       "objects",
       "archive"
@@ -826,7 +826,8 @@
       "culture"
     ],
     "artifactIds": [
-      "tamagotchi-1997"
+      "tamagotchi-1997",
+      "beanie-baby"
     ],
     "randomEligible": false
   },
@@ -891,6 +892,21 @@
     "randomEligible": false
   },
   {
+    "id": "story-missing-in-two-versions",
+    "type": "stories",
+    "path": "/stories/missing-in-two-versions/",
+    "title": "“Missing” has two ways to enter the room",
+    "summary": "Play Everything But the Girl’s 1994 album recording beside Todd Terry’s club mix. Listen for how the beat changes the space around Tracey Thorn’s voice.",
+    "tags": [
+      "music"
+    ],
+    "artifactIds": [
+      "jewel-case",
+      "cassette"
+    ],
+    "randomEligible": false
+  },
+  {
     "id": "story-napster-the-song-and-the-search",
     "type": "stories",
     "path": "/stories/napster-the-song-and-the-search/",
@@ -934,6 +950,22 @@
       "game-link-cable",
       "game-boy-pocket",
       "game-boy-color"
+    ],
+    "randomEligible": false
+  },
+  {
+    "id": "story-pokemon-snap-at-the-video-store",
+    "type": "stories",
+    "path": "/stories/pokemon-snap-at-the-video-store/",
+    "title": "Pokémon Snap, from cartridge to sticker",
+    "summary": "Shoot on rails, pick a frame, then carry your Nintendo 64 cartridge to a Blockbuster Snap Station. A 1999 game made photographs you could peel.",
+    "tags": [
+      "games"
+    ],
+    "artifactIds": [
+      "nintendo-64-console",
+      "n64-controller",
+      "blockbuster-store"
     ],
     "randomEligible": false
   },
@@ -1060,6 +1092,22 @@
     "randomEligible": false
   },
   {
+    "id": "story-the-beanie-baby-tag",
+    "type": "stories",
+    "path": "/stories/the-beanie-baby-tag/",
+    "title": "Read the Beanie Baby’s tag",
+    "summary": "Patti the Platypus turned up as both a Ty toy and a Happy Meal miniature. Here’s what the heart tag, sewn label and wrapper can tell you.",
+    "tags": [
+      "culture"
+    ],
+    "artifactIds": [
+      "beanie-baby",
+      "pogs",
+      "tamagotchi-1997"
+    ],
+    "randomEligible": false
+  },
+  {
     "id": "story-the-console-war-couch",
     "type": "stories",
     "path": "/stories/the-console-war-couch/",
@@ -1089,6 +1137,22 @@
       "playstation-hardware",
       "memory-card",
       "jewel-case"
+    ],
+    "randomEligible": false
+  },
+  {
+    "id": "story-the-dvd-had-a-menu",
+    "type": "stories",
+    "path": "/stories/the-dvd-had-a-menu/",
+    "title": "The DVD came with a menu",
+    "summary": "DVD chapter stops, subtitles and extras made the exact edition on the rental shelf matter. Try three choices from an early Sony DVD player.",
+    "tags": [
+      "movies-tv"
+    ],
+    "artifactIds": [
+      "vhs-tape",
+      "crt-television",
+      "blockbuster-store"
     ],
     "randomEligible": false
   },
@@ -2025,7 +2089,10 @@
       "culture",
       "holiday-toys-that-answered-back",
       "toys",
-      "mall"
+      "mall",
+      "beanie babies",
+      "ty",
+      "collecting"
     ],
     "artifactIds": [
       "beanie-baby"
@@ -2442,6 +2509,26 @@
     ],
     "artifactIds": [
       "sparcstation-20"
+    ],
+    "randomEligible": false
+  },
+  {
+    "id": "object-nintendo-64-console",
+    "type": "objects",
+    "path": "/archive/objects/nintendo-64-console/",
+    "title": "Nintendo 64 control deck",
+    "summary": "The cartridge slot is on top. The four controller sockets line up across the front.",
+    "tags": [
+      "nintendo 64",
+      "n64",
+      "console",
+      "control deck",
+      "game pak",
+      "pokémon snap",
+      "mario kart 64"
+    ],
+    "artifactIds": [
+      "nintendo-64-console"
     ],
     "randomEligible": false
   },

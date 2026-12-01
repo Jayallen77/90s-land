@@ -3140,6 +3140,132 @@
       "scope": "Sun SPARCstation 20, a 1994 model photographed by Logg Tandy in 2024. The photographer corrected the case color. Resized and set on white for 90s.land under CC BY-SA 4.0. Transparency composited onto white, resized and converted to WebP without cropping. Adaptation distributed under CC BY-SA 4.0.",
       "checkedAt": "2026-12-01",
       "type": "primary"
+    },
+    {
+      "id": "home-snap-manual",
+      "title": "Pokémon Snap instruction booklet",
+      "publisher": "Nintendo",
+      "url": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_PokemonSnap_EN.pdf",
+      "scope": "Original course controls, report scoring, and the Game Pak album.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "home-snap-nintendo",
+      "title": "Pokémon Snap for Nintendo 64",
+      "publisher": "Nintendo",
+      "url": "https://www.nintendo.com/us/whatsnew/nintendo-switch-online-expansion-pack-pokemon-snap-is-now-available/",
+      "scope": "Original 1999 platform, photographer, routes and scoring.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "home-snap-station",
+      "title": "The Bygone Glory of Blockbuster’s Pokémon Snap Station",
+      "publisher": "WIRED",
+      "url": "https://www.wired.com/story/blockbuster-pokemon-snap-station/",
+      "scope": "Reporting and eyewitness accounts of the U.S. rental-store kiosk and its sticker printing.",
+      "checkedAt": "2026-12-01",
+      "type": "secondary"
+    },
+    {
+      "id": "home-photo-n64",
+      "title": "Nintendo 64 control deck and controller",
+      "publisher": "Evan-Amos / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg",
+      "scope": "Reference photograph made in 2014. The photographer released it into the public domain.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "home-kart64-manual",
+      "title": "Mario Kart 64 instruction booklet",
+      "publisher": "Nintendo",
+      "url": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf",
+      "scope": "Front controller sockets, multiplayer setup and optional Controller Pak ghost data.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "home-sony-dvd-launch",
+      "title": "Sony Introduces DVD Video Player in Japanese Market",
+      "publisher": "Sony",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/199701/97A-003/",
+      "scope": "Sony’s January 1997 Japanese-market introduction of the DVP-S7000.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "home-sony-dvd-manual",
+      "title": "DVP-S7000 operating instructions",
+      "publisher": "Sony, archived by Sears PartsDirect",
+      "url": "https://c.searspartsdirect.com/mmh/lis_pdf/OWNM/98050046.pdf",
+      "scope": "Definitions of title and chapter, menu navigation, available audio and subtitles, and region limits.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "home-teenie-henry-ford",
+      "title": "Happy Birthday, Happy Meal",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/articles/happy-birthday-happy-meal",
+      "scope": "Documents 1997’s ten Teenie Beanies and identifies five names on surviving packaged toys.",
+      "checkedAt": "2026-12-01",
+      "type": "secondary"
+    },
+    {
+      "id": "home-teenie-reuters",
+      "title": "McDonald’s hopes to repeat Beanie Babies success",
+      "publisher": "Reuters, archived by McSpotlight",
+      "url": "https://www.mcspotlight.org/media/press/reuter_8may97.html",
+      "scope": "May 1997 reporting on the McDonald’s promotion and subsequent plans.",
+      "checkedAt": "2026-12-01",
+      "type": "contemporary"
+    },
+    {
+      "id": "home-beanie-tags",
+      "title": "Beanie Babies Tags",
+      "publisher": "Ty Plush Archive",
+      "url": "https://typlusharchive.com/beanietags/",
+      "scope": "Collector reference with photographs of differences among swing tags and sewn labels.",
+      "checkedAt": "2026-12-01",
+      "type": "secondary"
+    },
+    {
+      "id": "home-ebtg-history",
+      "title": "Everything But the Girl biography",
+      "publisher": "Everything But the Girl",
+      "url": "https://ebtg.com/about/",
+      "scope": "Artists’ account of the album and Todd Terry’s club-to-radio crossover.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "home-missing-album",
+      "title": "Missing (Amplified Heart album recording)",
+      "publisher": "Everything But the Girl / Reservoir Media",
+      "url": "https://www.youtube.com/watch?v=X7V99kzlO9I",
+      "scope": "Official artist-channel audio for the album version.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "home-missing-club",
+      "title": "Missing (Todd Terry Club Mix)",
+      "publisher": "Everything But the Girl / Reservoir Media",
+      "url": "https://www.youtube.com/watch?v=Pb0CePILF8M",
+      "scope": "Official artist-channel audio for Terry’s extended club mix.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "home-missing-billboard",
+      "title": "Billboard, February 10, 1996",
+      "publisher": "Billboard, archived by World Radio History",
+      "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1996/BB-1996-02-10.pdf#page=86",
+      "scope": "Contemporary interview with Ben Watt and reporting on the U.S. Atlantic album reissue.",
+      "checkedAt": "2026-12-01",
+      "type": "contemporary"
     }
   ],
   "events": [

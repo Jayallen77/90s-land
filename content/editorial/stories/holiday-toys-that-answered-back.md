@@ -1,4 +1,4 @@
-<!-- story: {"id": "holiday-toys-that-answered-back", "title": "The toy aisle began answering back", "category": "culture", "summary": "Tamagotchi and Furby made care, response and personality part of the toy’s appeal, in very different forms.", "art": "talkboy", "sourceIds": ["tamagotchi", "tamagotchi-museum", "new-chm-1998", "sprint-furby-manual", "sprint-original-tamagotchi", "sprint-tamagotchi-gen2", "connected-photo-tamagotchi-1997"], "objectIds": ["tamagotchi-1997"], "topics": ["collecting", "mall", "portable", "toys"], "relatedStoryIds": [], "publishedAt": "2026-10-01", "updatedAt": "2026-11-06"} -->
+<!-- story: {"id": "holiday-toys-that-answered-back", "title": "The toy aisle began answering back", "category": "culture", "summary": "Tamagotchi and Furby made care, response and personality part of the toy’s appeal, in very different forms.", "art": "talkboy", "sourceIds": ["tamagotchi", "tamagotchi-museum", "new-chm-1998", "sprint-furby-manual", "sprint-original-tamagotchi", "sprint-tamagotchi-gen2", "connected-photo-tamagotchi-1997", "home-teenie-henry-ford"], "objectIds": ["tamagotchi-1997", "beanie-baby"], "topics": ["collecting", "mall", "portable", "toys"], "relatedStoryIds": ["the-beanie-baby-tag"], "publishedAt": "2026-10-01", "updatedAt": "2026-12-01"} -->
 
 ## One wanted care. The other wanted your attention.
 
@@ -40,3 +40,7 @@ The language trick is another carefully arranged performance. The toy progresses
 Tiger’s 1999 manual gives the original-generation toy a particular naming routine: tickle the tummy three times, waiting for speech and movement to finish between each action, then pet its back. The result is a programmed introduction with a name the owner can write down. It makes the toy’s individual identity part of learning its controls.
 
 Neither toy needed an internet account to feel demanding. A menu, a few sensors and a well-timed response were enough to suggest company. The fun lies in seeing how much personality each design wrung from its particular limits.
+
+## The toy with something to read
+
+A [Beanie Baby](/stories/the-beanie-baby-tag/) could hold a child’s attention with the character name in a paper heart. Tamagotchi used its screen to ask for a fresh action. Put the two next to each other and there are two small things to read, one attached to a seam and the other built into a circuit.

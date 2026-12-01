@@ -10,14 +10,15 @@ def local_url(value):
 
 def inline(text):
     parts=[];last=0
-    for m in re.finditer(r'\[([^\]]+)\]\(([^\s)]+)\)|\*\*([^*]+)\*\*|`([^`]+)`',text):
+    for m in re.finditer(r'\[([^\]]+)\]\(([^\s)]+)\)|\*\*([^*]+)\*\*|`([^`]+)`|(?<![\w*])\*(\S[^*]*?)\*(?![\w*])',text):
         parts.append(escape(text[last:m.start()]))
-        label,url,bold,code=m.groups()
+        label,url,bold,code,emphasis=m.groups()
         if url:
             safe=(url.startswith('/') and not url.startswith('//')) or urlsplit(url).scheme=='https'
             parts.append(f'<a href="{escape(url,quote=True)}">{escape(label)}</a>' if safe else escape(label))
         elif bold:parts.append(f'<strong>{escape(bold)}</strong>')
-        else:parts.append(f'<code>{escape(code)}</code>')
+        elif code:parts.append(f'<code>{escape(code)}</code>')
+        else:parts.append(f'<em>{escape(emphasis)}</em>')
         last=m.end()
     return ''.join(parts)+escape(text[last:])
 

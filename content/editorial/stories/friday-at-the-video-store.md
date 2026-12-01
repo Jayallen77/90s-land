@@ -1,4 +1,4 @@
-<!-- story: {"id": "friday-at-the-video-store", "title": "Friday night at the video store", "category": "movies-tv", "summary": "The new-release shelf is nearly empty. Everyone still has an opinion about what to rent.", "art": "blockbuster-store", "objectIds": ["blockbuster-store", "vhs-tape", "crt-television"], "sourceIds": ["polish-viacom-1997"], "topics": ["film", "video-store"], "publishedAt": "2026-09-27", "updatedAt": "2026-12-01", "relatedStoryIds": ["horror-knew-the-rules", "summer-at-the-multiplex", "toy-story-one-frame-at-a-time"]} -->
+<!-- story: {"id": "friday-at-the-video-store", "title": "Friday night at the video store", "category": "movies-tv", "summary": "The new-release shelf is nearly empty. Everyone still has an opinion about what to rent.", "art": "blockbuster-store", "objectIds": ["blockbuster-store", "vhs-tape", "crt-television"], "sourceIds": ["polish-viacom-1997", "home-sony-dvd-manual", "home-snap-station"], "topics": ["film", "video-store"], "publishedAt": "2026-09-27", "updatedAt": "2026-12-01", "relatedStoryIds": ["horror-knew-the-rules", "summer-at-the-multiplex", "toy-story-one-frame-at-a-time", "the-dvd-had-a-menu", "pokemon-snap-at-the-video-store"]} -->
 
 ## The new-release wall had other plans
 
@@ -29,3 +29,9 @@ The contrast makes the arrival of a film like [Toy Story](/stories/toy-story-one
 At checkout, membership and the shop’s rental terms govern the loan. The due time is attached to the object, not to when you finish watching. A cassette placed on top of the television is still your responsibility tomorrow.
 
 Rewinding restores the tape to its beginning; it does not erase it. Returning it closes another part of the transaction. Viacom’s period reporting treats Blockbuster as a rental business built around inventory and customers. The familiar movie cover is only the front of that system. The [VHS file](/archive/objects/vhs-tape/) explains the mechanism you took home.
+
+## Two reasons to check the format
+
+A [DVD rental](/stories/the-dvd-had-a-menu/) added a new question at the shelf. The name on the case might be the same as the tape beside it, while the disc version could offer chapter stops, alternate audio tracks or extras. Check the case against the equipment you actually have at home.
+
+At participating shops, the [Pokémon Snap Station](/stories/pokemon-snap-at-the-video-store/) put a different kind of counter in the rental store. Bring in a cartridge with photographs saved on it and the kiosk could send you home with a sheet of stickers.

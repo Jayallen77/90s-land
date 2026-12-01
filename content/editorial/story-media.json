@@ -908,5 +908,96 @@
     "eraNote": "Original score graphic for the WNBA’s June 21, 1997 opener at the Great Western Forum. Penny Toler scored first for Los Angeles. New York won 67–57.",
     "reviewedAt": "2026-12-01",
     "sha256": "24ba119e9ac1850c7ec806e3436b512796960c03d69db973b3a2dccf9b21c178"
+  },
+  "pokemon-snap-at-the-video-store": {
+    "kind": "image",
+    "src": "/assets/media/take-it-home/snap-print-run.webp",
+    "width": 1280,
+    "height": 800,
+    "alt": "Three original symbols show a viewfinder, a game cartridge and a sheet of peelable stickers.",
+    "caption": "Original diagram of the journey from a Pokémon Snap photograph to a Blockbuster sticker sheet.",
+    "reviewedAt": "2026-12-01",
+    "depictedSubject": "Three original symbols show a viewfinder, a game cartridge and a sheet of peelable stickers.",
+    "eraNote": "Original diagram of the journey from a Pokémon Snap photograph to a Blockbuster sticker sheet.",
+    "sha256": "8e72d505c90587b156596131a0d2c3e750590242b1fa9721a9ee0bde9754ef19",
+    "credit": "90s.land",
+    "sourceUrl": "https://90s.land/credits/#original-diagrams",
+    "sourceIdentity": "90s.land:original-diagram:snap-print-run",
+    "license": "Original 90s.land artwork",
+    "licenseUrl": "https://90s.land/credits/#original-diagrams",
+    "usageTerms": "Original editorial artwork created for 90s.land.",
+    "visualType": "explanatory-diagram",
+    "focalPoint": [
+      50,
+      50
+    ]
+  },
+  "the-dvd-had-a-menu": {
+    "kind": "image",
+    "src": "/assets/media/take-it-home/chapter-menu.webp",
+    "width": 1280,
+    "height": 800,
+    "alt": "Invented DVD scene-selection screen with three chapter tiles. Lights Out, the second scene, is highlighted.",
+    "caption": "Original illustration of a disc-authored chapter menu, using an invented film.",
+    "reviewedAt": "2026-12-01",
+    "depictedSubject": "Invented DVD scene-selection screen with three chapter tiles. Lights Out, the second scene, is highlighted.",
+    "eraNote": "Original illustration of a disc-authored chapter menu, using an invented film.",
+    "sha256": "d7f574a4fe464379476833939b4ba3b8e1b943bbffee7eefa1462dc680a00e3a",
+    "credit": "90s.land",
+    "sourceUrl": "https://90s.land/credits/#original-diagrams",
+    "sourceIdentity": "90s.land:original-diagram:chapter-menu",
+    "license": "Original 90s.land artwork",
+    "licenseUrl": "https://90s.land/credits/#original-diagrams",
+    "usageTerms": "Original editorial artwork created for 90s.land.",
+    "visualType": "explanatory-diagram",
+    "focalPoint": [
+      50,
+      50
+    ]
+  },
+  "the-beanie-baby-tag": {
+    "kind": "image",
+    "src": "/assets/media/expansion/beanie-baby.jpg",
+    "alt": "A collection of Beanie Baby bears.",
+    "width": 960,
+    "height": 1280,
+    "credit": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mom%27s_Beanies_(9120344523).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "reviewedAt": "2026-12-01",
+    "caption": "A later reference photograph of a Beanie Baby bear collection. The bear lineup is separate from the 1997 Teenie promotion.",
+    "depictedSubject": "A collection of Beanie Baby bears",
+    "usageTerms": "CC BY-SA 2.0",
+    "eraNote": "Reference photograph of a collection, with the individual bear releases left unidentified.",
+    "sourceIdentity": "https://commons.wikimedia.org/wiki/File:Mom%27s_Beanies_(9120344523).jpg",
+    "sha256": "52e0f294f0951b7e5fccc479234e66c486c2158a17fe46c6115a0930981790ab",
+    "focalPoint": [
+      50,
+      41
+    ]
+  },
+  "missing-in-two-versions": {
+    "kind": "image",
+    "src": "/assets/media/take-it-home/missing-two-arrangements.webp",
+    "width": 1280,
+    "height": 800,
+    "alt": "Original listening graphic for Missing with two panels labeled Album recording and Todd Terry club mix.",
+    "caption": "Original listening graphic for “Missing.” The marks suggest differences in pulse rather than showing measured audio.",
+    "reviewedAt": "2026-12-01",
+    "depictedSubject": "Original listening graphic for Missing with two panels labeled Album recording and Todd Terry club mix.",
+    "eraNote": "Original listening graphic for “Missing.” The marks suggest differences in pulse rather than showing measured audio.",
+    "sha256": "34172799b5daf6caf2b08897807189f7967177720a4e53926675cb4333f16c15",
+    "credit": "90s.land",
+    "sourceUrl": "https://90s.land/credits/#original-diagrams",
+    "sourceIdentity": "90s.land:original-diagram:missing-two-arrangements",
+    "license": "Original 90s.land artwork",
+    "licenseUrl": "https://90s.land/credits/#original-diagrams",
+    "usageTerms": "Original editorial artwork created for 90s.land.",
+    "visualType": "explanatory-diagram",
+    "focalPoint": [
+      50,
+      50
+    ]
   }
 }

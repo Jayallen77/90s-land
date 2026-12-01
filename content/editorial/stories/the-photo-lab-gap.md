@@ -1,4 +1,4 @@
-<!-- story: {"id": "the-photo-lab-gap", "title": "The photograph came home later", "category": "culture", "summary": "Disposable cameras and photo labs separated taking a picture from knowing what the picture would become.", "art": "disposable-camera", "sourceIds": ["new-fujifilm-history", "new-chm-1994", "new-casio-history", "sprint-qv10", "dec-qv10-manual"], "objectIds": ["disposable-camera", "digital-camera", "floppy-disk", "family-pc", "crt-television"], "topics": ["design", "mall", "portable"], "relatedStoryIds": ["carrying-files-home"], "publishedAt": "2026-10-01", "updatedAt": "2026-12-01"} -->
+<!-- story: {"id": "the-photo-lab-gap", "title": "The photograph came home later", "category": "culture", "summary": "Disposable cameras and photo labs separated taking a picture from knowing what the picture would become.", "art": "disposable-camera", "sourceIds": ["new-fujifilm-history", "new-chm-1994", "new-casio-history", "sprint-qv10", "dec-qv10-manual", "home-snap-manual", "home-snap-station"], "objectIds": ["disposable-camera", "digital-camera", "floppy-disk", "family-pc", "crt-television"], "topics": ["design", "mall", "portable"], "relatedStoryIds": ["carrying-files-home", "pokemon-snap-at-the-video-store"], "publishedAt": "2026-10-01", "updatedAt": "2026-12-01"} -->
 
 ## The shutter clicked; the answer came later
 
@@ -30,8 +30,8 @@ To show a group, use the camera’s video-out connection and the supplied cable 
 
 The envelope of negatives and prints gave a film photograph other destinations. A print could go in a letter or a locker, and the negative could make another copy. With a digital camera, an image could be seen immediately and still spend the rest of its life on one device until someone moved it.
 
-## The picture is not finished at the shutter
+## What do you put in the envelope?
 
-An illustrative holiday photograph still has a journey after capture. Film needs development and printing. Digital capture needs a way to move, store and show the file. A screen can reveal a mistake sooner without making the later steps automatic.
+A lab print lets you bring a picture to school or send it through the post. The [QuickSnap](/archive/objects/disposable-camera/) gets you to the shutter with very little setup. The next decisions happen when you open the envelope and see what is there.
 
-That is the useful comparison with the [QuickSnap](/archive/objects/disposable-camera/): one design reduces the decisions at the moment of taking the picture, while another supplies feedback before the moment has entirely passed. Different forms of convenience produce different things to remember doing.
+A stranger route opened in 1999. In [Pokémon Snap](/stories/pokemon-snap-at-the-video-store/), you could review the picture on the television, favorite it on the Game Pak and bring that cartridge to a participating Blockbuster to print it. You chose which shots to turn into stickers while looking at pictures you already knew. Even the imaginary camera needed a real trip to finish the job.

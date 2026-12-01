@@ -1062,6 +1062,23 @@
         "height": 365
       }
     ],
+    "/assets/media/take-it-home/nintendo-64-console.webp": [
+      {
+        "src": "/assets/generated/editorial/nintendo-64-console-240.webp",
+        "width": 240,
+        "height": 110
+      },
+      {
+        "src": "/assets/generated/editorial/nintendo-64-console-480.webp",
+        "width": 480,
+        "height": 220
+      },
+      {
+        "src": "/assets/generated/editorial/nintendo-64-console-960.webp",
+        "width": 960,
+        "height": 439
+      }
+    ],
     "/assets/media/stories/doom-commands-diagram.png": [
       {
         "src": "/assets/generated/editorial/story-the-secret-button-sequence-240.webp",
@@ -1385,6 +1402,57 @@
         "height": 600
       }
     ],
+    "/assets/media/take-it-home/snap-print-run.webp": [
+      {
+        "src": "/assets/generated/editorial/story-pokemon-snap-at-the-video-store-240.webp",
+        "width": 240,
+        "height": 150
+      },
+      {
+        "src": "/assets/generated/editorial/story-pokemon-snap-at-the-video-store-480.webp",
+        "width": 480,
+        "height": 300
+      },
+      {
+        "src": "/assets/generated/editorial/story-pokemon-snap-at-the-video-store-960.webp",
+        "width": 960,
+        "height": 600
+      }
+    ],
+    "/assets/media/take-it-home/chapter-menu.webp": [
+      {
+        "src": "/assets/generated/editorial/story-the-dvd-had-a-menu-240.webp",
+        "width": 240,
+        "height": 150
+      },
+      {
+        "src": "/assets/generated/editorial/story-the-dvd-had-a-menu-480.webp",
+        "width": 480,
+        "height": 300
+      },
+      {
+        "src": "/assets/generated/editorial/story-the-dvd-had-a-menu-960.webp",
+        "width": 960,
+        "height": 600
+      }
+    ],
+    "/assets/media/take-it-home/missing-two-arrangements.webp": [
+      {
+        "src": "/assets/generated/editorial/story-missing-in-two-versions-240.webp",
+        "width": 240,
+        "height": 150
+      },
+      {
+        "src": "/assets/generated/editorial/story-missing-in-two-versions-480.webp",
+        "width": 480,
+        "height": 300
+      },
+      {
+        "src": "/assets/generated/editorial/story-missing-in-two-versions-960.webp",
+        "width": 960,
+        "height": 600
+      }
+    ],
     "/assets/media/stories/memory-blocks-diagram.png": [
       {
         "src": "/assets/generated/editorial/figure-memory-blocks-240.webp",
@@ -1704,6 +1772,10 @@
     "assets/generated/editorial/sparcstation-20-240.webp": "04188876625307e39b92b115f9a0ae2733b90471a0b8817755af1abb34271b1d",
     "assets/generated/editorial/sparcstation-20-480.webp": "bb45b9c5db4f424f884393b9cc13e672f12772d77382005c4521576dd672b6a8",
     "assets/generated/editorial/sparcstation-20-960.webp": "583b5b2c0dd0a1a894cb4235375fc21f681504696fd27d348495506c52fd2c3e",
+    "assets/media/take-it-home/nintendo-64-console.webp": "4fbfbe715d327ccad809d6f7415621db370b36504a5a69de20d377dc1d578ef6",
+    "assets/generated/editorial/nintendo-64-console-240.webp": "81b2284f2ede28023998b0af4bf509dd195e5d0edfd8eafa4e9528692f78f0ba",
+    "assets/generated/editorial/nintendo-64-console-480.webp": "893b4d888629e695200cc4431a74f9bd525e02b51e178c378fbd9bc3c2ba6209",
+    "assets/generated/editorial/nintendo-64-console-960.webp": "4eb4bd8d653bb20e78d791ed6f324c05edb5767dc4db72700f846b6dd154ee33",
     "assets/media/stories/doom-commands-diagram.png": "467c901d62d422ad9bfd3b92cd1f23c2c8fc5e0510d803fe11fa377dbbd60b26",
     "assets/generated/editorial/story-the-secret-button-sequence-240.webp": "0c4519f55c9d6ac767fd3e9ada45729b5591790cc186e2c8853c638db094ea08",
     "assets/generated/editorial/story-the-secret-button-sequence-480.webp": "9d95b45a39d6a65475eed0419e96a169fb5d06634d86d500e7ecf5008092cd84",
@@ -1780,6 +1852,18 @@
     "assets/generated/editorial/story-the-wnbas-first-saturday-240.webp": "115563ee4f2cba338f4b24328927293725d991725b90dd13700f047f2f258ac5",
     "assets/generated/editorial/story-the-wnbas-first-saturday-480.webp": "8cfcfa296015073c9cde9ea5dd3fcc027f10f6924e19ca8001d03f4814fab642",
     "assets/generated/editorial/story-the-wnbas-first-saturday-960.webp": "2fe867ff68c9a017e6e8da4ae0e3107c0da42ff2e6d453488dcd57bf2b9fb4e2",
+    "assets/media/take-it-home/snap-print-run.webp": "8e72d505c90587b156596131a0d2c3e750590242b1fa9721a9ee0bde9754ef19",
+    "assets/generated/editorial/story-pokemon-snap-at-the-video-store-240.webp": "49254faf2ada733fbb4dee139c5789c0bcc89b196a182f87a18dbcf09d52be37",
+    "assets/generated/editorial/story-pokemon-snap-at-the-video-store-480.webp": "e9ca3099250ff4b541575db3d17e6ee2ae2019e966edafe25ed123291d537b96",
+    "assets/generated/editorial/story-pokemon-snap-at-the-video-store-960.webp": "8a5d8af402f0d7061659b6264bae65a4d0b5d3b78d96ef73d46f762cf112b6aa",
+    "assets/media/take-it-home/chapter-menu.webp": "d7f574a4fe464379476833939b4ba3b8e1b943bbffee7eefa1462dc680a00e3a",
+    "assets/generated/editorial/story-the-dvd-had-a-menu-240.webp": "daf7ea5aaa13a0390f732bb878afe2b154b101969ef08b63e6b40957f116675b",
+    "assets/generated/editorial/story-the-dvd-had-a-menu-480.webp": "5a84d913a8d06c19695c54371a8f5ef896e29de51caa195be2e51e9f0b6c5215",
+    "assets/generated/editorial/story-the-dvd-had-a-menu-960.webp": "b17d1075235c2ac171ce604bb397ed905fa29f78a87a2c0094108fa94fef3ec4",
+    "assets/media/take-it-home/missing-two-arrangements.webp": "34172799b5daf6caf2b08897807189f7967177720a4e53926675cb4333f16c15",
+    "assets/generated/editorial/story-missing-in-two-versions-240.webp": "7a514668faf21404c6ba3dc4127c37d575d8511c5d871777b225f47785e08d14",
+    "assets/generated/editorial/story-missing-in-two-versions-480.webp": "aabf9896cf5df62b3221f03a0422688e8c49d1373ed590b3ada629b826e2a574",
+    "assets/generated/editorial/story-missing-in-two-versions-960.webp": "3568f8db0f8b816c2733b3cb8586cc2312dfe7ce268ff2657171168de3bcaef3",
     "assets/media/stories/memory-blocks-diagram.png": "d916ecadd027839d7d08d8c9be9d04e0210e9c72503c123e92ceb71e3a7699f7",
     "assets/generated/editorial/figure-memory-blocks-240.webp": "4945a0b1237d4d121d6b25c7ee69580671209193ae1ad136e19bf7150a5603f5",
     "assets/generated/editorial/figure-memory-blocks-480.webp": "10a46e5a7800e8ebf1d9f17c4731aa781de2dc5a06c4ea9d1e8cfc9138f13d37",

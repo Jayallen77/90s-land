@@ -1096,6 +1096,16 @@
       "checkedAt": "2026-12-01",
       "method": "Original source metadata, license and local visual subject review",
       "adaptation": "Transparency composited onto white, resized and converted to WebP without cropping. Adaptation distributed under CC BY-SA 4.0."
+    },
+    {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "credit": "Evan-Amos",
+      "id": "nintendo-64-console",
+      "checkedAt": "2026-12-01",
+      "method": "Compared public-domain declaration and photograph description on Wikimedia Commons with the downloaded original.",
+      "adaptation": "Proportional resizing and WebP encoding. The complete frame is preserved."
     }
   ]
 }

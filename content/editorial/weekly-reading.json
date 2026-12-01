@@ -24,14 +24,14 @@
     "genesis-controller"
   ],
   "1994": [
-    "rnb-had-many-voices",
+    "missing-in-two-versions",
     "carrying-files-home",
     "zip-drive",
     "playstation-hardware"
   ],
   "1995": [
     "toy-story-one-frame-at-a-time",
-    "the-photo-lab-gap",
+    "missing-in-two-versions",
     "windows-95-start",
     "digital-camera"
   ],
@@ -42,10 +42,10 @@
     "webtv"
   ],
   "1997": [
-    "the-wnbas-first-saturday",
-    "holiday-toys-that-answered-back",
-    "tamagotchi-1997",
-    "palm-pilot"
+    "the-dvd-had-a-menu",
+    "the-beanie-baby-tag",
+    "beanie-baby",
+    "tamagotchi-1997"
   ],
   "1998": [
     "pokemon-needed-a-friend",
@@ -54,9 +54,9 @@
     "rio-pmp300"
   ],
   "1999": [
+    "pokemon-snap-at-the-video-store",
     "napster-the-song-and-the-search",
-    "the-memory-card-with-a-screen",
-    "dreamcast-vmu",
-    "nokia-3210"
+    "nintendo-64-console",
+    "dreamcast-vmu"
   ]
 }

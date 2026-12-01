@@ -1171,7 +1171,7 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "reviewedAt": "2026-10-29",
-      "caption": "Shelves of films inside a Blockbuster video rental store.",
+      "caption": "Interior of the Anchorage Blockbuster photographed in 2018.",
       "depictedSubject": "Blockbuster store interior",
       "usageTerms": "CC BY 2.0",
       "eraNote": "1990–1999",
@@ -1202,12 +1202,19 @@
         "paragraphs": [
           "The cover can remain visible when the rentable copies are already out. A visitor must choose something the group wants and the shop can supply. Checkout creates a loan with a due time. The film’s ending does not end that obligation; the copy still needs to make the return journey. The Friday feature follows that larger evening."
         ]
+      },
+      {
+        "heading": "The sticker print was yours to keep",
+        "paragraphs": [
+          "At participating U.S. shops in 1999, a Nintendo Snap Station gave a game cartridge another reason to visit Blockbuster. The kiosk read saved Pokémon Snap pictures and printed them as stickers. The interior photograph shows a later Anchorage store, so the kiosk is explored separately in the Pokémon Snap feature."
+        ]
       }
     ],
-    "reviewedAt": "2026-11-05",
+    "reviewedAt": "2026-12-01",
     "sourceIds": [
       "polish-object-blockbuster-store",
-      "polish-viacom-1997"
+      "polish-viacom-1997",
+      "home-snap-station"
     ]
   },
   {
@@ -1380,7 +1387,8 @@
       1999
     ],
     "relatedArtifacts": [
-      "transparent-n64-controller"
+      "transparent-n64-controller",
+      "nintendo-64-console"
     ],
     "relatedRoutes": [
       "/stories/a-whole-new-dimension/",
@@ -3012,20 +3020,19 @@
     "room": "culture",
     "label": "The tag was part of the object.",
     "curatorNote": "The tag was part of the object.",
-    "whyItMattered": "A Beanie Baby is a small soft toy with an identity carried through its design, name and tags. The bears in this group are individual collectibles, not evidence that every Beanie Baby belonged to one release or commanded the same price.",
+    "whyItMattered": "A Beanie Baby carries its character through the shape of the plush and its labels. The paper heart can name the toy at a glance. The small fabric label sewn into a seam gives you another place to look when a well-loved toy has lost the paper tag.",
     "sections": [
       {
-        "heading": "The tag changes how you handle the toy",
+        "heading": "A heart tag and a lunch-bag wrapper",
         "paragraphs": [
-          "Playing, collecting and preserving condition create different priorities. A tag can supply information a loose toy cannot, while a photograph alone cannot establish authenticity, production variation or market value. The ordinary softness of the object sits beside a collector’s interest in particulars. Those two ways of caring for it need not lead to the same decisions."
+          "A full-size Ty toy and a Teenie miniature can share a character name. In the Henry Ford’s group of 1997 McDonald’s toys, the individual wrappers identify the promotion. On an unwrapped plush, the markings still attached to the toy become the starting point. The collection photograph shows a group of bears, with individual variants left unidentified."
         ]
       }
     ],
     "sourceIds": [
-      "polish-object-beanie-baby",
       "new-photo-beanie-baby",
-      "tamagotchi",
-      "tamagotchi-museum"
+      "home-teenie-henry-ford",
+      "home-beanie-tags"
     ],
     "media": {
       "kind": "image",
@@ -3069,9 +3076,12 @@
       "culture",
       "holiday-toys-that-answered-back",
       "toys",
-      "mall"
+      "mall",
+      "beanie babies",
+      "ty",
+      "collecting"
     ],
-    "reviewedAt": "2026-11-05"
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "pogs",
@@ -4866,6 +4876,87 @@
       "dec-sun-renderfarm",
       "dec-renderman",
       "dec-photo-sparcstation"
+    ]
+  },
+  {
+    "id": "nintendo-64-console",
+    "slug": "nintendo-64-console",
+    "title": "Nintendo 64 control deck",
+    "dateRange": {
+      "startYear": 1996,
+      "endYear": 1999,
+      "label": "1996–1999 · era of use"
+    },
+    "room": "games",
+    "label": "Four sockets, one screen.",
+    "curatorNote": "The cartridge slot is on top. The four controller sockets line up across the front.",
+    "whyItMattered": "Slide a Game Pak into the top, connect the first controller on the left and switch on the deck. All four controller sockets are built into the machine. For a game such as Mario Kart 64, the number of controllers at the television changes the kinds of races or battles on offer.",
+    "media": {
+      "kind": "image",
+      "src": "/assets/media/take-it-home/nintendo-64-console.webp",
+      "width": 1560,
+      "height": 714,
+      "alt": "Charcoal Nintendo 64 control deck with four front sockets and a gray three-prong controller.",
+      "caption": "Original charcoal Nintendo 64 control deck and gray controller. Reference photograph made in 2014.",
+      "reviewedAt": "2026-12-01",
+      "depictedSubject": "Charcoal Nintendo 64 control deck with four front sockets and a gray three-prong controller.",
+      "eraNote": "Original charcoal Nintendo 64 control deck and gray controller. Reference photograph made in 2014.",
+      "sha256": "4fbfbe715d327ccad809d6f7415621db370b36504a5a69de20d377dc1d578ef6",
+      "credit": "Evan-Amos",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg",
+      "sourceIdentity": "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "usageTerms": "Public domain release by the photographer. Resized and converted to WebP without cropping.",
+      "originalSha256": "a0b73029653227b9e3acd8b620f6748feeb78a333c321dae55bc5d5a7d0441ee",
+      "focalPoint": [
+        54,
+        50
+      ]
+    },
+    "relatedYears": [
+      1996,
+      1999
+    ],
+    "relatedArtifacts": [
+      "n64-controller",
+      "transparent-n64-controller",
+      "playstation-hardware"
+    ],
+    "relatedRoutes": [],
+    "target": "/zones/games/",
+    "interaction": null,
+    "status": "verified",
+    "randomEligible": true,
+    "tags": [
+      "nintendo 64",
+      "n64",
+      "console",
+      "control deck",
+      "game pak",
+      "pokémon snap",
+      "mario kart 64"
+    ],
+    "sections": [
+      {
+        "heading": "A cartridge and a Controller Pak do different jobs",
+        "paragraphs": [
+          "Pokémon Snap keeps your album on the Game Pak. That made it possible to take the cartridge to the Snap Station with the pictures still on it. Mario Kart 64 gives the separately sold Controller Pak a different job. Plugged into the controller, it can save compatible Time Trial ghost data. What you can carry depends on the game."
+        ]
+      },
+      {
+        "heading": "Four sockets share one picture",
+        "paragraphs": [
+          "In Mario Kart 64, extra controllers let the game divide the television picture among players. The fourth socket is a physical invitation. The game still has to support the mode and everyone has to be able to see their corner."
+        ]
+      }
+    ],
+    "reviewedAt": "2026-12-01",
+    "sourceIds": [
+      "polish-n64",
+      "home-snap-manual",
+      "home-kart64-manual",
+      "home-photo-n64"
     ]
   }
 ]

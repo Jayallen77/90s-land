@@ -140,7 +140,7 @@
         "playstation-japan"
       ],
       "storyIds": [
-        "when-grunge-broke-through",
+        "missing-in-two-versions",
         "same-time-next-week",
         "fifteen-blocks-of-memory",
         "a-web-you-could-make",
@@ -170,7 +170,7 @@
         "galileo-jupiter-arrival"
       ],
       "storyIds": [
-        "from-mixtape-to-file",
+        "missing-in-two-versions",
         "toy-story-one-frame-at-a-time",
         "fifteen-blocks-of-memory",
         "the-family-computer",
@@ -208,10 +208,10 @@
         "holiday-toys-that-answered-back"
       ],
       "objectIds": [
-        "n64-controller",
         "playstation-hardware",
         "vhs-tape",
-        "game-boy-pocket"
+        "game-boy-pocket",
+        "nintendo-64-console"
       ]
     },
     {
@@ -232,16 +232,16 @@
       ],
       "storyIds": [
         "french-house-in-the-filter",
-        "same-time-next-week",
+        "the-dvd-had-a-menu",
         "fifteen-blocks-of-memory",
         "a-web-you-could-make",
-        "the-wnbas-first-saturday"
+        "the-beanie-baby-tag"
       ],
       "objectIds": [
         "aim-away-message",
         "cdr-spindle",
         "tamagotchi-1997",
-        "playstation-hardware"
+        "beanie-baby"
       ]
     },
     {
@@ -293,15 +293,15 @@
       "storyIds": [
         "napster-the-song-and-the-search",
         "same-time-next-week",
-        "the-memory-card-with-a-screen",
+        "pokemon-snap-at-the-video-store",
         "texting-on-twelve-keys",
         "the-team-behind-the-1999-final"
       ],
       "objectIds": [
-        "dreamcast",
         "y2k-office",
         "dreamcast-vmu",
-        "nokia-3210"
+        "nokia-3210",
+        "nintendo-64-console"
       ]
     }
   ]

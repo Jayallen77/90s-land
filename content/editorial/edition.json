@@ -1,32 +1,32 @@
 {
-  "title": "Behind the screen",
-  "intro": "Follow a film frame from Pixar’s workstations to the theater. Look down at a Dreamcast controller, watch the WNBA’s first tip-off, and trace the trip an MP3 took before it reached your headphones.",
-  "feature": "the-memory-card-with-a-screen",
+  "title": "The version you took home",
+  "intro": "Bring a Pokémon Snap cartridge to the sticker printer. Turn a Beanie over to read the tag. Skip straight to a DVD chapter, then hear how a house remix made one song feel like a different room.",
+  "feature": "pokemon-snap-at-the-video-store",
   "picks": [
-    "toy-story-one-frame-at-a-time",
-    "napster-the-song-and-the-search",
-    "the-wnbas-first-saturday",
+    "the-dvd-had-a-menu",
+    "the-beanie-baby-tag",
+    "missing-in-two-versions",
     "the-photo-lab-gap",
-    "fifteen-blocks-of-memory",
-    "same-time-next-week",
+    "the-memory-card-with-a-screen",
+    "toy-story-one-frame-at-a-time",
     "friday-at-the-video-store",
-    "from-mixtape-to-file"
+    "record-store-discovery"
   ],
   "collections": {
     "/zones/games/": {
-      "title": "The controller had a window",
-      "intro": "Give a Chao 128 blocks, see why the VMU could work with flat batteries, and compare the card with the one you carried for PlayStation.",
-      "feature": "the-memory-card-with-a-screen"
+      "title": "Bring the cartridge",
+      "intro": "There’s a beach to photograph and a chart for grading the shot. Then a trip to the video store can put it on a sticker.",
+      "feature": "pokemon-snap-at-the-video-store"
     },
     "/zones/music/": {
-      "title": "How did you find that song?",
-      "intro": "Follow Napster’s list of filenames, build a timed mix, or hear how Stardust turned one sample into the center of a record.",
-      "feature": "napster-the-song-and-the-search"
+      "title": "Which version did you hear?",
+      "intro": "Play Tracey Thorn’s first vocal entrance twice, then follow the version you want to the back of the jewel case.",
+      "feature": "missing-in-two-versions"
     },
     "/zones/tv-movies/": {
-      "title": "From a frame to a Friday night",
-      "intro": "See how Pixar gave plastic its shine, then follow a film from the theater to the rental shelf and the household VCR.",
-      "feature": "toy-story-one-frame-at-a-time"
+      "title": "Go back to chapter four",
+      "intro": "Try the choices on an early DVD player, then head to the rental shelf where the edition became part of the decision.",
+      "feature": "the-dvd-had-a-menu"
     },
     "/zones/tech-toys/": {
       "title": "The whole job took more than one machine",
@@ -34,9 +34,9 @@
       "feature": "thirty-two-megabytes"
     },
     "/zones/culture/": {
-      "title": "Watch the opening minutes",
-      "intro": "Meet the WNBA through its first broadcast, then follow the clearance, save and shot that decided the 1999 Women’s World Cup.",
-      "feature": "the-wnbas-first-saturday"
+      "title": "Keep the heart on",
+      "intro": "Meet two versions of Patti the Platypus and see what survives in tags, wrappers and the toys that came inside.",
+      "feature": "the-beanie-baby-tag"
     },
     "/zones/fashion/": {
       "title": "The garment carries a reference",
@@ -70,9 +70,9 @@
     }
   },
   "objectIds": [
-    "digital-camera",
+    "nintendo-64-console",
     "vhs-tape",
-    "cdr-spindle",
-    "crt-television"
+    "digital-camera",
+    "jewel-case"
   ]
 }

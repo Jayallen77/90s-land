@@ -424,7 +424,7 @@
     "type": "highlights",
     "recordType": "route",
     "title": "The object archive",
-    "summary": "69 objects, interfaces, and recreations from the 1990s.",
+    "summary": "70 objects, interfaces, and recreations from the 1990s.",
     "href": "/archive/objects/",
     "tags": [
       "objects",
@@ -1179,6 +1179,9 @@
       "holiday-toys-that-answered-back",
       "toys",
       "mall",
+      "beanie babies",
+      "ty",
+      "collecting",
       "culture",
       "1993–1999 · era of use"
     ],
@@ -1594,6 +1597,26 @@
       "renderman",
       "tech-toys",
       "1994–1999 · era of use"
+    ],
+    "external": false
+  },
+  {
+    "id": "artifact-nintendo-64-console",
+    "type": "objects",
+    "recordType": "artifact",
+    "title": "Nintendo 64 control deck",
+    "summary": "The cartridge slot is on top. The four controller sockets line up across the front.",
+    "href": "/archive/objects/nintendo-64-console/",
+    "tags": [
+      "nintendo 64",
+      "n64",
+      "console",
+      "control deck",
+      "game pak",
+      "pokémon snap",
+      "mario kart 64",
+      "games",
+      "1996–1999 · era of use"
     ],
     "external": false
   },
@@ -8590,7 +8613,9 @@
       "| On the shelf or counter | What it tells you |\n| --- | --- |\n| Display box | The title and the store’s way of selling the evening to you. |\n| Rentable copy | Whether somebody can take that film home now. |\n| Checkout record | The copy that went out and the terms of the loan. |",
       "The contrast makes the arrival of a film like [Toy Story](/stories/toy-story-one-frame-at-a-time/) easier to picture. Its animation depended on a farm of networked workstations. Once a film reached the rental shelf on [VHS](/archive/objects/vhs-tape/), watching it at home took a working VCR and a cassette the previous customer had returned.",
       "At checkout, membership and the shop’s rental terms govern the loan. The due time is attached to the object, not to when you finish watching. A cassette placed on top of the television is still your responsibility tomorrow.",
-      "Rewinding restores the tape to its beginning; it does not erase it. Returning it closes another part of the transaction. Viacom’s period reporting treats Blockbuster as a rental business built around inventory and customers. The familiar movie cover is only the front of that system. The [VHS file](/archive/objects/vhs-tape/) explains the mechanism you took home."
+      "Rewinding restores the tape to its beginning; it does not erase it. Returning it closes another part of the transaction. Viacom’s period reporting treats Blockbuster as a rental business built around inventory and customers. The familiar movie cover is only the front of that system. The [VHS file](/archive/objects/vhs-tape/) explains the mechanism you took home.",
+      "A [DVD rental](/stories/the-dvd-had-a-menu/) added a new question at the shelf. The name on the case might be the same as the tape beside it, while the disc version could offer chapter stops, alternate audio tracks or extras. Check the case against the equipment you actually have at home.",
+      "At participating shops, the [Pokémon Snap Station](/stories/pokemon-snap-at-the-video-store/) put a different kind of counter in the rental store. Bring in a cartridge with photographs saved on it and the kiosk could send you home with a sheet of stickers."
     ],
     "external": false
   },
@@ -8608,7 +8633,6 @@
       "mp3",
       "portable",
       "1990",
-      "1995",
       "Press Record too late and the first beat was gone. Stop too slowly and the next song arrived uninvited. Making a tape meant caring about the tiny stretch between tracks as well as the tracks themselves. A sequence existed in time before it existed as a list.",
       "That is the enjoyable constraint: the receiver hears your opening choice first, then discovers how you meant the next one to follow. A mixtape can be an introduction, a private radio show or a rather elaborate way of saying “listen to this part.” It does not need to pretend to be the definitive soundtrack to a decade.",
       "Here is an original listening sequence of 1990s recordings, short enough for one nominal 30-minute side of a C60 cassette. **The reference timings come from the linked digital editions**, including the identified later mixes or remasters. This is a present-day reconstruction, not a recovered historical tape or a claim that those reissues existed in 1995.",
@@ -8704,7 +8728,8 @@
       "Tiger’s original-generation manual identifies sensors for touch, light, sound and orientation. Pet the back, tickle the tummy, cover the light sensor or turn the toy upside down and you offer different inputs. Motor noise belongs to the mechanism; it is not a fault just because the character is meant to appear alive.",
       "The language trick is another carefully arranged performance. The toy progresses from more Furbish toward more English as play continues. That is programmed development, not an open-ended ability to learn and repeat anything a child says. The manual supplies a dictionary and instructions because the owner is learning the toy’s system, too.",
       "Tiger’s 1999 manual gives the original-generation toy a particular naming routine: tickle the tummy three times, waiting for speech and movement to finish between each action, then pet its back. The result is a programmed introduction with a name the owner can write down. It makes the toy’s individual identity part of learning its controls.",
-      "Neither toy needed an internet account to feel demanding. A menu, a few sensors and a well-timed response were enough to suggest company. The fun lies in seeing how much personality each design wrung from its particular limits."
+      "Neither toy needed an internet account to feel demanding. A menu, a few sensors and a well-timed response were enough to suggest company. The fun lies in seeing how much personality each design wrung from its particular limits.",
+      "A [Beanie Baby](/stories/the-beanie-baby-tag/) could hold a child’s attention with the character name in a paper heart. Tamagotchi used its screen to ask for a fresh action. Put the two next to each other and there are two small things to read, one attached to a seam and the other built into a circuit."
     ],
     "external": false
   },
@@ -8813,6 +8838,34 @@
     "external": false
   },
   {
+    "id": "story-missing-in-two-versions",
+    "type": "stories",
+    "recordType": "story",
+    "title": "“Missing” has two ways to enter the room",
+    "summary": "Play Everything But the Girl’s 1994 album recording beside Todd Terry’s club mix. Listen for how the beat changes the space around Tracey Thorn’s voice.",
+    "href": "/stories/missing-in-two-versions/",
+    "tags": [
+      "Music",
+      "everything but the girl",
+      "missing",
+      "tracey thorn",
+      "ben watt",
+      "todd terry",
+      "house",
+      "remix",
+      "amplified heart",
+      "1994",
+      "1995",
+      "Start with the [album recording of “Missing”](https://www.youtube.com/watch?v=X7V99kzlO9I) from Everything But the Girl’s *Amplified Heart* (1994). Listen to the small picked guitar figure and the shuffle around it. Tracey Thorn’s voice sounds close. The backing gives the ends of her lines room to trail away.",
+      "Now cue [Todd Terry’s club mix](https://www.youtube.com/watch?v=Pb0CePILF8M). Let the opening run until the first vocal. The kick establishes the count before Thorn comes in. Once she starts singing, try holding your attention on the drum instead. It keeps the room moving through the gaps between phrases, which makes those gaps feel different. The recognizable melody and the steady beat can pull your ear in separate directions.",
+      "1. **Before the voice.** Listen to what gives each recording its first sense of movement. Terry’s longer opening leaves time to hear the beat as a pattern of its own.\n2. **The first verse.** Follow Thorn’s phrasing. In the mix, keep counting the pulse under the places where she leaves a little air.\n3. **The chorus.** Switch back to the album cut. Listen for how much of the shape of the tune was already there. Play the same passage in the remix and let the kick be the detail you follow.",
+      "There’s already a groove in the original. The fun is hearing how one version brings it up close to a voice and the other makes the beat something a room full of people can share.",
+      "Everything But the Girl describe Terry’s house version moving from underground clubs into radio play. A February 1996 *Billboard* interview with Ben Watt catches the transition while it was still under way. The magazine reported that a late-1995 U.S. Atlantic reissue of *Amplified Heart* added Terry’s remix as track eleven. Someone who came in to buy the hit could take both readings of it home on that edition.",
+      "Put yourself in front of a row of [jewel cases](/archive/objects/jewel-case/). If the radio or a DJ sent you looking for “Missing,” finding those letters on the back of a CD was only the first check. The full mix name and where it landed in the track list could tell you whether you were buying the sound you had in your head. That was one small advantage of turning the case over before you got to the counter."
+    ],
+    "external": false
+  },
+  {
     "id": "story-napster-the-song-and-the-search",
     "type": "stories",
     "recordType": "story",
@@ -8899,6 +8952,33 @@
     "external": false
   },
   {
+    "id": "story-pokemon-snap-at-the-video-store",
+    "type": "stories",
+    "recordType": "story",
+    "title": "Pokémon Snap, from cartridge to sticker",
+    "summary": "Shoot on rails, pick a frame, then carry your Nintendo 64 cartridge to a Blockbuster Snap Station. A 1999 game made photographs you could peel.",
+    "href": "/stories/pokemon-snap-at-the-video-store/",
+    "tags": [
+      "Games",
+      "pokémon snap",
+      "pokemon snap",
+      "nintendo 64",
+      "n64",
+      "blockbuster",
+      "snap station",
+      "photography",
+      "1999",
+      "A Pikachu is standing on the beach. By the time you have aimed the camera and realized how small it looks in the viewfinder, the cart is already rolling past. In Nintendo’s 1999 *Pokémon Snap*, you play photographer Todd on a course through Pokémon Island. The route keeps moving while you look around, aim and time the shutter. To get another clean look at the same stretch of beach, you can run the course again.",
+      "Professor Oak wants one photograph of each species for judging. His rules give the game a particular look. Make the subject large enough, catch it doing something, and put it in the middle of the frame for the technique bonus. A second Pokémon of the same species can help. A frame you would keep for its odd silhouette might score lower than a centered portrait with a readable pose.",
+      "The useful trick is to remember where the surprise happened. On a second run you can point the camera at a spot before the subject appears. Later tools also let you provoke a reaction. The shared beach is the same, but the photographer is now paying attention to the few seconds before the shot.",
+      "| Where the picture goes | What you are choosing |\n| --- | --- |\n| Professor Oak’s report | Which shot of a species to submit for the game’s score. |\n| Your album on the Game Pak | Which pictures you want to keep, including a favorite Oak might score poorly. |\n| Snap Station sticker sheet | Which saved pictures you want to take home on paper. |",
+      "The album matters because it gives a scored game room for taste. If two pictures of Pikachu differ mostly in how centered the subject is, Oak is easy to predict. The one you show a friend might be the frame where something funny almost happened out of shot.",
+      "At participating U.S. Blockbuster stores, a Snap Station took the game’s pictures out of the television. Bring the *Pokémon Snap* cartridge, insert it at the kiosk and choose saved pictures for a sheet of stickers. The cabinet had a controller and a screen for making the selection, with a printer inside. The pictures you had already taken at home were the material the store worked with.",
+      "Compare that trip with [dropping off a film camera](/stories/the-photo-lab-gap/). Both meant carrying a physical object to a counter. With a QuickSnap you could still be waiting to see whether a face was in focus. Here you had already looked through the photos. The trip decided which ones could leave the cartridge and go on a notebook."
+    ],
+    "external": false
+  },
+  {
     "id": "story-record-store-discovery",
     "type": "stories",
     "recordType": "story",
@@ -8919,7 +8999,7 @@
       "Vinyl gave that information another scale. A larger sleeve invited inspection, while labels and edition details could matter to someone looking for a particular version. Format was part of the choice, rather than a neutral container around an identical experience.",
       "For a buyer with a limited budget, those clues mattered. There might be no convenient way to hear every possibility before choosing. A trusted recommendation could reduce the risk, while a striking cover could make an unknown title feel worth trying.",
       "Suppose you know “Sour Times” but have not heard the rest of Dummy. Buying the album asks a different question from buying the single: do you want that familiar track again, or the surrounding sequence too? The [Bristol guide](/stories/bristol-between-the-beats/) supplies a listening route through “Roads” and the album’s other textures.",
-      "That example is an editorial reconstruction, not testimony from a particular shop visit. Its little uncertainty is the point. A shelf can put the right record within reach while leaving the interesting decision entirely to the person holding it."
+      "Sometimes the same title appeared twice on the same back cover. In early 1996, *Billboard* reported that a late-1995 U.S. Atlantic edition of *Amplified Heart* added [Todd Terry’s “Missing” remix](/stories/missing-in-two-versions/) as an eleventh track. If that was the “Missing” you heard on the radio, the track list helped you bring home the right version. It also gave you the chance to compare it with the album recording."
     ],
     "external": false
   },
@@ -8970,7 +9050,6 @@
       "1992",
       "1993",
       "1994",
-      "1997",
       "1999",
       "A schedule could make the same television feel like several different places. Morning cartoons, an evening sitcom and a late film belonged to different parts of the day, even when the screen never moved. The appointment was part of the program.",
       "Nickelodeon made that especially clear with SNICK, its Saturday-night block. Four neighboring shows turned an ordinary stretch of cable television into a named destination. You could arrive for one and find the next already waiting.",
@@ -9131,6 +9210,32 @@
     "external": false
   },
   {
+    "id": "story-the-beanie-baby-tag",
+    "type": "stories",
+    "recordType": "story",
+    "title": "Read the Beanie Baby’s tag",
+    "summary": "Patti the Platypus turned up as both a Ty toy and a Happy Meal miniature. Here’s what the heart tag, sewn label and wrapper can tell you.",
+    "href": "/stories/the-beanie-baby-tag/",
+    "tags": [
+      "Culture",
+      "beanie babies",
+      "beanie baby",
+      "teenie beanies",
+      "ty",
+      "collecting",
+      "mcdonald’s",
+      "toys",
+      "1997",
+      "Patti was a Ty Beanie Baby. In 1997, Patti could also turn up in a McDonald’s bag as one of ten Teenie Beanie Babies, the smaller toys Ty made for the promotion. The Henry Ford preserves a group in their original individual wrappers. There’s Patti next to Pinky the Flamingo, Chops the Lamb, Chocolate the Moose and Goldie the Goldfish. A fun-size Patti showed how much recognition Ty could fit into a familiar shape and a little bit of type.",
+      "If two toys share a character name, what else can you read? Start with the things the toy came with. The package, hanging tag and sewn label were made for different jobs. A toy carried around loose for years may only have one of those left.",
+      "| Part | What to look for |\n| --- | --- |\n| Paper swing tag | On regular retail Beanies, the familiar heart opens. Different generations lay out the character’s name and other details differently. |\n| Sewn fabric label | Look for the maker and printed production details. This label often stays with the toy after the paper heart is lost. |\n| Promotion wrapper | The wrapper on a sealed 1997 Teenie supplies evidence of the McDonald’s run. Keep the distinction between the character and the edition. |",
+      "The [bears in the collection](/archive/objects/beanie-baby/) show how a repeated shape gives differences in color and decoration more weight. The least mysterious way to describe one in a family box is to start with the visible clues. Write down the name if the tag still gives it. Note markings on the fabric label separately. Write “tag missing” when it is missing. You can learn quite a bit without having to make a guess about a price.",
+      "By May 1997, Reuters was already reporting on the success of the McDonald’s promotion and the company’s hopes of repeating it with another toy line. A small toy could send customers back for a character they had missed. Saving the wrapper also preserved a piece of the promotion that an opened toy on its own could no longer show.",
+      "In the same decade, [an electronic pet](/stories/holiday-toys-that-answered-back/) demanded attention through a screen or a sensor. A Beanie Baby lay where you left it. The next thing to do came from outside the toy. Find the one your friend has, make room for the next one, or keep the heart from being bent in the bottom of a bag."
+    ],
+    "external": false
+  },
+  {
     "id": "story-the-console-war-couch",
     "type": "stories",
     "recordType": "story",
@@ -9181,6 +9286,32 @@
       "It also exposed differences quickly. Rage Racer asked for a different rhythm from Tomb Raider. Carnage Heart’s machines and systems made a different invitation again. A household did not need to agree on one full-price purchase before discovering those contrasts.",
       "Sony’s later retrospective describes Underground’s blend of video magazine and game samples, but it cannot establish the contents of every regional Demo One. The identifiers keep those histories from collapsing into one imaginary compilation.",
       "Pair this story with the [memory card](/archive/objects/memory-card/): even a disc full of promotional material could ask for some of those precious blocks. The software was temporary. The decision about what to keep was yours."
+    ],
+    "external": false
+  },
+  {
+    "id": "story-the-dvd-had-a-menu",
+    "type": "stories",
+    "recordType": "story",
+    "title": "The DVD came with a menu",
+    "summary": "DVD chapter stops, subtitles and extras made the exact edition on the rental shelf matter. Try three choices from an early Sony DVD player.",
+    "href": "/stories/the-dvd-had-a-menu/",
+    "tags": [
+      "Movies & TV",
+      "dvd",
+      "vhs",
+      "chapters",
+      "rental",
+      "film",
+      "subtitles",
+      "sony dvp-s7000",
+      "1997",
+      "On a [VHS tape](/archive/objects/vhs-tape/) you could rewind to show somebody a scene. You had to find it by moving through the tape, watching the picture during a search or making a guess from the counter. A DVD with a chapter menu offered a different conversation. Somebody could say “go back to chapter four,” and a named or pictured stopping point could take you straight there.",
+      "DVD menus were authored on the disc. The player supplied buttons to move among choices and select them, and the movie publisher decided which choices would be there. Sony’s DVP-S7000 player and manual give us a concrete look at what that bargain offered when Sony introduced the model in Japan in 1997.",
+      "| You want to… | What the player and disc can do |\n| --- | --- |\n| Show the opening of a particular scene | Use a chapter entry the disc publisher placed at or near it. A disc may let you skip chapters even without a pictorial scene menu. |\n| Hear another language | Choose another audio track if one was recorded on the disc. The case is a place to check which languages the edition actually includes. |\n| Read the dialogue | Select an available subtitle track. Turning on subtitles takes a compatible track on the disc as well as a player with the control. |",
+      "A chapter is an address within a title. A disc can have a feature film as one title and another separately playable item as a second. That is how a menu can offer both *Scene selection*, which sends you to a place in the feature, and *Bonus material*, which can take you into a different video. It is also why the numbering can start over when you change titles.",
+      "On [Friday at the video store](/stories/friday-at-the-video-store/), landing a copy of the movie was already a small victory. Now the format on the case told you whether your machine could play it. The back could also settle a household debate before you paid. Was the track someone needed actually on this edition? Was that making-of feature included on the copy you were holding?",
+      "An early DVD brought its own limits. The DVP-S7000 manual describes region restrictions, a condition that could matter if you brought a disc home from overseas. It also describes disc-specific restrictions on some operations. Two movies that looked interchangeable in their clear plastic cases could allow different things once you sat down with the remote."
     ],
     "external": false
   },
@@ -9281,7 +9412,6 @@
       "sega",
       "chao",
       "dreamcast",
-      "1999",
       "Slide Sega’s Visual Memory Unit into the Dreamcast controller and its little screen sits in the controller window. You can look down without handing over the pad or putting the game on pause. A game can put an icon there or send it information. Pull the unit out and there’s a directional pad and a pair of buttons under the screen, a set of controls you scarcely need for an ordinary save.",
       "The Dreamcast arrived in the US on September 9, 1999. Sega’s VMU manual describes three jobs for the accessory: storing files, running a compatible mini-game, and keeping time. Compare it with a [PlayStation memory card](/archive/objects/memory-card/). Both make progress portable. The VMU makes the storage device a small part of the game’s interface.",
       "In the original Dreamcast *Sonic Adventure*, you could raise a Chao in the garden and send it to the VMU for *Chao Adventure*. The game’s manual describes transferring a Chao through a machine in the garden, and playing on the detached unit. When you bring it back, the results of the little trip can affect the creature in the garden. The version described here is the Dreamcast original, including its own mini-game and save requirements.",
@@ -9315,8 +9445,8 @@
       "{{figure:qv10-in-the-photo-lab}}",
       "To show a group, use the camera’s video-out connection and the supplied cable to bring the images up on a compatible television. To edit or save them on a computer, the manual describes a separate QV-Link connection. Those are three different stages: seeing the shot on the camera, showing it on a screen, and moving it into a computer. Only the first was as simple as looking down.",
       "The envelope of negatives and prints gave a film photograph other destinations. A print could go in a letter or a locker, and the negative could make another copy. With a digital camera, an image could be seen immediately and still spend the rest of its life on one device until someone moved it.",
-      "An illustrative holiday photograph still has a journey after capture. Film needs development and printing. Digital capture needs a way to move, store and show the file. A screen can reveal a mistake sooner without making the later steps automatic.",
-      "That is the useful comparison with the [QuickSnap](/archive/objects/disposable-camera/): one design reduces the decisions at the moment of taking the picture, while another supplies feedback before the moment has entirely passed. Different forms of convenience produce different things to remember doing."
+      "A lab print lets you bring a picture to school or send it through the post. The [QuickSnap](/archive/objects/disposable-camera/) gets you to the shutter with very little setup. The next decisions happen when you open the envelope and see what is there.",
+      "A stranger route opened in 1999. In [Pokémon Snap](/stories/pokemon-snap-at-the-video-store/), you could review the picture on the television, favorite it on the Game Pak and bring that cartridge to a participating Blockbuster to print it. You chose which shots to turn into stickers while looking at pictures you already knew. Even the imaginary camera needed a real trip to finish the job."
     ],
     "external": false
   },
@@ -9389,7 +9519,6 @@
       "basketball",
       "wnba",
       "television",
-      "1997",
       "Penny Toler scores with 19:01 left in the opening half. The Los Angeles Sparks are on the board, and so is the new league. June 21, 1997, at the Great Western Forum in Inglewood, California, starts with a jumper. It ends with the New York Liberty winning 67–57.",
       "The league has published the full game, including the original television broadcast. Watch from the opening tip and learn the floor before you learn the story. Look for Lisa Leslie in the middle for Los Angeles, Rebecca Lobo near the basket for New York and Teresa Weatherspoon bringing the ball up. There’s time to see the teams find a rhythm before the final score becomes the point of the afternoon.",
       "The Liberty and the Sparks shared the opening broadcast. Six more clubs filled in the schedule: the Charlotte Sting, Cleveland Rockers, Houston Comets, Phoenix Mercury, Sacramento Monarchs and Utah Starzz. Viewers had a new map of professional basketball to learn. Houston wound up at the center of that first season, even though the first telecast belonged to Los Angeles and New York.",
@@ -9492,7 +9621,6 @@
       "grunge",
       "rock",
       "1991",
-      "1994",
       "The opening guitar of Nirvana’s “Smells Like Teen Spirit” makes a useful entrance into the early 1990s: a recognizable shape, a sudden increase in force, and a voice that could sound exposed and furious inside the same song. Nevermind arrived in September 1991. Its success made one particular version of the Pacific Northwest’s music impossible to ignore.",
       "That breakthrough did not create the scene around it. Nirvana, Pearl Jam, Soundgarden, and Alice in Chains had different voices, histories, and musical priorities. Hearing them together can explain why a label became useful; listening carefully explains why it never described every record particularly well.",
       "Nirvana’s own chronology places the band at Seattle’s OK Hotel in April 1991 and records the Nevermind release that September. Venues and dates connect the familiar chorus to people already playing in rooms before the wider breakthrough.",

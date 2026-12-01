@@ -13,5 +13,8 @@ class ArticleBlocksTests(unittest.TestCase):
  def test_figure_has_accessible_caption_and_large_view(self):
   html=blocks.render(blocks.parse('{{figure:memory-blocks}}'),'Read this card')
   self.assertIn('<figure',html);self.assertIn('<figcaption>',html);self.assertIn('alt="',html);self.assertIn('View large',html);self.assertNotIn('{{figure:',html)
+ def test_album_titles_render_as_escaped_emphasis(self):
+  html=blocks.inline('Play *Amplified Heart*, then **compare** *<the mix>*. Keep `*literal*` and 3*4*5.')
+  self.assertEqual(html,'Play <em>Amplified Heart</em>, then <strong>compare</strong> <em>&lt;the mix&gt;</em>. Keep <code>*literal*</code> and 3*4*5.')
  def test_unknown_figure_fails_authoring(self):
   with self.assertRaises(KeyError):blocks.render([{'type':'figure','id':'missing-proof'}],'Figure')

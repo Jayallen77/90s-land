@@ -240,16 +240,16 @@
       }
     },
     "/timeline/1999/": {
-      "src": "/assets/generated/share/timeline-1999-5f5b49f7fbcc.jpg",
+      "src": "/assets/generated/share/timeline-1999-86d32832c8d1.jpg",
       "width": 1200,
       "height": 630,
       "alt": "90s.land sharing card: 1999. Object from the collection.",
-      "inputDigest": "5f5b49f7fbcce9f776c40337d8f71084c1552e05f027ff9375ef07c28204758c",
-      "sha256": "7df3001879e2ceabeff7e0f6963edf1ee340aea347aa768d6a0ed000479bf42f",
+      "inputDigest": "86d32832c8d11210b4b8ba41775b4fe1d0a9c76d5e5df7f7b337dfb16c4bba14",
+      "sha256": "46ee844f7c38c6516aea042a6bb2a4815a8c3b3e11da6487aa6f350e6d9db85d",
       "visual": {
-        "src": "/assets/media/timeline-1999/dreamcast-console.jpg",
-        "credit": "Evan-Amos",
-        "license": "CC BY-SA 3.0",
+        "src": "/assets/media/timeline-1999/y2k-response-office.jpg",
+        "credit": "Cabinet Public Affairs Office, Government of Japan / Prime Minister’s Office website",
+        "license": "CC BY 4.0 (Government of Japan Standard Terms of Use 2.0)",
         "label": "OBJECT FROM THE COLLECTION"
       }
     },
@@ -408,12 +408,12 @@
       }
     },
     "/archive/objects/": {
-      "src": "/assets/generated/share/object-archive-43e2c9fde1b4.jpg",
+      "src": "/assets/generated/share/object-archive-bbfb86fc953a.jpg",
       "width": 1200,
       "height": 630,
       "alt": "90s.land sharing card: The object archive. Original graphic.",
-      "inputDigest": "43e2c9fde1b41b2842b04a738d9c1f46d22c8e7ee95bd5bbc2d47dfeb2b011d5",
-      "sha256": "3a9b5409986402ce0c94373feba518738c94898b4b3a85c72bf2d2cb136d1992",
+      "inputDigest": "bbfb86fc953ab32a9ef3db746e7b1f99b8f27f612f88ce0e586f81a8caba25ce",
+      "sha256": "fba619705273f56a28cc2f6005efd4feacf77d142d6cdc3965d5dd7faa920642",
       "visual": {
         "src": null,
         "credit": "90s.land · original graphic",
@@ -701,6 +701,20 @@
         "label": "STORY PHOTOGRAPH"
       }
     },
+    "/stories/missing-in-two-versions/": {
+      "src": "/assets/generated/share/story-missing-in-two-versions-fba35b848a7e.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "90s.land sharing card: “Missing” has two ways to enter the room. Explanatory diagram.",
+      "inputDigest": "fba35b848a7ea696625a793ffc94feeb9149db1bec8fb72fd479576bc28ea62c",
+      "sha256": "092b12ac948077c2c7aef101bb52a9a7f279f76d0db08292878aeac356f8f3da",
+      "visual": {
+        "src": "/assets/media/take-it-home/missing-two-arrangements.webp",
+        "credit": "90s.land",
+        "license": "Original 90s.land artwork",
+        "label": "EXPLANATORY DIAGRAM"
+      }
+    },
     "/stories/napster-the-song-and-the-search/": {
       "src": "/assets/generated/share/story-napster-the-song-and-the-search-d842085d9c7c.jpg",
       "width": 1200,
@@ -741,6 +755,20 @@
         "credit": "Evan-Amos",
         "license": "Public domain",
         "label": "STORY PHOTOGRAPH"
+      }
+    },
+    "/stories/pokemon-snap-at-the-video-store/": {
+      "src": "/assets/generated/share/story-pokemon-snap-at-the-video-store-ed4d85d9006d.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "90s.land sharing card: Pokémon Snap, from cartridge to sticker. Explanatory diagram.",
+      "inputDigest": "ed4d85d9006d8ac5ebad7aa1b55e7ba6b33aa7cdcb153184d24c88775fcc747f",
+      "sha256": "6013cbcefef148ab9db60b0831d5d9901d33d852a855c00446a56510e8aab994",
+      "visual": {
+        "src": "/assets/media/take-it-home/snap-print-run.webp",
+        "credit": "90s.land",
+        "license": "Original 90s.land artwork",
+        "label": "EXPLANATORY DIAGRAM"
       }
     },
     "/stories/record-store-discovery/": {
@@ -855,6 +883,20 @@
         "label": "STORY PHOTOGRAPH"
       }
     },
+    "/stories/the-beanie-baby-tag/": {
+      "src": "/assets/generated/share/story-the-beanie-baby-tag-46f60c9b36bc.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "90s.land sharing card: Read the Beanie Baby’s tag. Story photograph.",
+      "inputDigest": "46f60c9b36bc20fb27fd192b7eb34b96877efc490be2acd220464139b324dc77",
+      "sha256": "7577e1eb6002b518b2d8a1c5e5cfe04a15ac0377576fa8096e0b275baef06327",
+      "visual": {
+        "src": "/assets/media/expansion/beanie-baby.jpg",
+        "credit": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+        "license": "CC BY-SA 2.0",
+        "label": "STORY PHOTOGRAPH"
+      }
+    },
     "/stories/the-console-war-couch/": {
       "src": "/assets/generated/share/story-the-console-war-couch-d08411e1a592.jpg",
       "width": 1200,
@@ -881,6 +923,20 @@
         "credit": "Michael Liddell",
         "license": "Public domain",
         "label": "STORY PHOTOGRAPH"
+      }
+    },
+    "/stories/the-dvd-had-a-menu/": {
+      "src": "/assets/generated/share/story-the-dvd-had-a-menu-145431cc9d1c.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "90s.land sharing card: The DVD came with a menu. Explanatory diagram.",
+      "inputDigest": "145431cc9d1c205eb1f8d4af5a04d1c99ed181067a1501a3cfbbd8d0097c02ca",
+      "sha256": "ef535945a80c4d0dbf5c6401e746b5888182cab5f72ec1932281f1d3d79654b2",
+      "visual": {
+        "src": "/assets/media/take-it-home/chapter-menu.webp",
+        "credit": "90s.land",
+        "license": "Original 90s.land artwork",
+        "label": "EXPLANATORY DIAGRAM"
       }
     },
     "/stories/the-family-computer/": {
@@ -2028,6 +2084,20 @@
         "src": "/assets/media/behind-the-screen/sparcstation-20.webp",
         "credit": "Logg Tandy",
         "license": "CC BY-SA 4.0",
+        "label": "OBJECT FROM THE COLLECTION"
+      }
+    },
+    "/archive/objects/nintendo-64-console/": {
+      "src": "/assets/generated/share/object-nintendo-64-console-99fd9aaccddb.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "90s.land sharing card: Nintendo 64 control deck. Object from the collection.",
+      "inputDigest": "99fd9aaccddb9704521d4e508d0d1918e0dc85e386f6681ea00546098654f919",
+      "sha256": "6a22f4ccd37a02d04f2d0f38592673f99cc92109b783d19d8f4471ccb6150681",
+      "visual": {
+        "src": "/assets/media/take-it-home/nintendo-64-console.webp",
+        "credit": "Evan-Amos",
+        "license": "Public domain",
         "label": "OBJECT FROM THE COLLECTION"
       }
     }

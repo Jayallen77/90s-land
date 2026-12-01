@@ -33,6 +33,19 @@
         "dreamcast-vmu",
         "sparcstation-20"
       ]
+    },
+    {
+      "id": "20261201-the-version-you-took-home",
+      "introducedAt": "2026-12-01",
+      "storyIds": [
+        "pokemon-snap-at-the-video-store",
+        "the-dvd-had-a-menu",
+        "the-beanie-baby-tag",
+        "missing-in-two-versions"
+      ],
+      "objectIds": [
+        "nintendo-64-console"
+      ]
     }
   ]
 }

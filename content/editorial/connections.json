@@ -115,6 +115,10 @@
   ],
   "/stories/friday-at-the-video-store/": [
     {
+      "url": "/stories/the-dvd-had-a-menu/",
+      "reason": "Explore the choices a DVD case could promise before checkout."
+    },
+    {
       "url": "/stories/toy-story-one-frame-at-a-time/",
       "reason": "See the work that happened before an animated film reached the theater and, later, the rental shelf."
     },
@@ -179,6 +183,10 @@
   ],
   "/stories/holiday-toys-that-answered-back/": [
     {
+      "url": "/stories/the-beanie-baby-tag/",
+      "reason": "Read the clues that came with a toy that never needed batteries."
+    },
+    {
       "url": "/archive/objects/tamagotchi-1997/",
       "reason": "Inspect the documented 1997 toy behind the new lead photograph."
     },
@@ -236,6 +244,10 @@
     }
   ],
   "/stories/record-store-discovery/": [
+    {
+      "url": "/stories/missing-in-two-versions/",
+      "reason": "Listen to two recordings someone might have asked for under one title."
+    },
     {
       "url": "/archive/objects/jewel-case/",
       "reason": "The booklet, tray and spine each carry useful information."
@@ -408,6 +420,10 @@
     }
   ],
   "/stories/the-photo-lab-gap/": [
+    {
+      "url": "/stories/pokemon-snap-at-the-video-store/",
+      "reason": "Take a picture in a game and see how it came out as a sticker."
+    },
     {
       "url": "/archive/objects/digital-camera/",
       "reason": "Look at the original QV-10 and see how it previewed photos or sent them to another screen."
@@ -639,6 +655,10 @@
   ],
   "/archive/objects/vhs-tape/": [
     {
+      "url": "/stories/the-dvd-had-a-menu/",
+      "reason": "Compare finding a scene on tape with selecting a disc chapter."
+    },
+    {
       "url": "/stories/same-time-next-week/",
       "reason": "Use the cassette to rearrange a broadcast appointment."
     },
@@ -662,6 +682,10 @@
     }
   ],
   "/archive/objects/blockbuster-store/": [
+    {
+      "url": "/stories/pokemon-snap-at-the-video-store/",
+      "reason": "Find the N64 sticker kiosk that shared the rental shop."
+    },
     {
       "url": "/stories/friday-at-the-video-store/",
       "reason": "Follow choosing, borrowing and returning a particular copy."
@@ -700,6 +724,10 @@
     }
   ],
   "/archive/objects/n64-controller/": [
+    {
+      "url": "/archive/objects/nintendo-64-console/",
+      "reason": "See all four sockets on the other end of that cord."
+    },
     {
       "url": "/stories/a-whole-new-dimension/",
       "reason": "Try the movement and camera jobs behind the unusual grips."
@@ -939,6 +967,10 @@
   ],
   "/archive/objects/beanie-baby/": [
     {
+      "url": "/stories/the-beanie-baby-tag/",
+      "reason": "Follow Patti from the toy shop to a McDonald’s wrapper."
+    },
+    {
       "url": "/archive/objects/pogs/",
       "reason": "Compare collecting a design with putting it into play."
     },
@@ -1038,6 +1070,10 @@
     }
   ],
   "/archive/objects/jewel-case/": [
+    {
+      "url": "/stories/missing-in-two-versions/",
+      "reason": "See why a remix credit on a case could matter."
+    },
     {
       "url": "/stories/record-store-discovery/",
       "reason": "Credits and catalogue details help a shopper decide."
@@ -1325,6 +1361,72 @@
     {
       "url": "/archive/objects/family-pc/",
       "reason": "Compare a studio workstation’s task with a computer shared at home."
+    }
+  ],
+  "/stories/pokemon-snap-at-the-video-store/": [
+    {
+      "url": "/archive/objects/nintendo-64-console/",
+      "reason": "Find the Game Pak slot on the console that took the photographs."
+    },
+    {
+      "url": "/archive/objects/blockbuster-store/",
+      "reason": "See the inside of a surviving rental shop."
+    },
+    {
+      "url": "/stories/the-photo-lab-gap/",
+      "reason": "Compare the film envelope with a print you could choose onscreen."
+    }
+  ],
+  "/stories/the-dvd-had-a-menu/": [
+    {
+      "url": "/archive/objects/vhs-tape/",
+      "reason": "Follow the tape through the machine and see what rewinding does."
+    },
+    {
+      "url": "/stories/friday-at-the-video-store/",
+      "reason": "Go back to the shelf where choosing a film began."
+    },
+    {
+      "url": "/timeline/1995/#event-dvd-announced",
+      "reason": "Separate the 1995 format announcement from later machines and movies."
+    }
+  ],
+  "/stories/the-beanie-baby-tag/": [
+    {
+      "url": "/archive/objects/beanie-baby/",
+      "reason": "Look through a real collection of bears."
+    },
+    {
+      "url": "/stories/holiday-toys-that-answered-back/",
+      "reason": "Compare the paper heart with an electronic pet’s screen."
+    }
+  ],
+  "/stories/missing-in-two-versions/": [
+    {
+      "url": "/archive/objects/jewel-case/",
+      "reason": "See the case with space for a track list and booklet."
+    },
+    {
+      "url": "/stories/record-store-discovery/",
+      "reason": "Read the track list like a shopper looking for a specific mix."
+    },
+    {
+      "url": "/stories/french-house-in-the-filter/",
+      "reason": "Hear another club arrangement put a familiar sound in a new setting."
+    }
+  ],
+  "/archive/objects/nintendo-64-console/": [
+    {
+      "url": "/stories/pokemon-snap-at-the-video-store/",
+      "reason": "Follow a Game Pak from the console to a sticker printer."
+    },
+    {
+      "url": "/archive/objects/n64-controller/",
+      "reason": "See how the three-prong controller fits the hand."
+    },
+    {
+      "url": "/stories/a-whole-new-dimension/",
+      "reason": "Use Mario’s castle to meet a different kind of N64 camera."
     }
   ]
 }
