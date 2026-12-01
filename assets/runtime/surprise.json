@@ -171,6 +171,15 @@
     "target": "/stories/minidisc-small-door/"
   },
   {
+    "id": "story-napster-the-song-and-the-search",
+    "kind": "story",
+    "title": "Napster put the song in a search box",
+    "teaser": "Type a title and see what other listeners have. Napster made finding a track feel immediate, even when getting the file took longer.",
+    "dateLabel": "The 1990s",
+    "room": "Music story",
+    "target": "/stories/napster-the-song-and-the-search/"
+  },
+  {
     "id": "story-one-more-challenger",
     "kind": "story",
     "title": "One more challenger at the arcade",
@@ -306,6 +315,15 @@
     "target": "/stories/the-landline-negotiation/"
   },
   {
+    "id": "story-the-memory-card-with-a-screen",
+    "kind": "story",
+    "title": "The memory card with a screen",
+    "teaser": "The Dreamcast VMU saved a game, displayed information through the controller, and could take a tiny version of Sonic Adventure out of the living room.",
+    "dateLabel": "The 1990s",
+    "room": "Games story",
+    "target": "/stories/the-memory-card-with-a-screen/"
+  },
+  {
     "id": "story-the-photo-lab-gap",
     "kind": "story",
     "title": "The photograph came home later",
@@ -333,6 +351,15 @@
     "target": "/stories/the-team-behind-the-1999-final/"
   },
   {
+    "id": "story-the-wnbas-first-saturday",
+    "kind": "story",
+    "title": "The WNBA’s first Saturday",
+    "teaser": "On June 21, 1997, Penny Toler put the first points on the board at the Forum. The opening broadcast introduced two teams and a season still to play.",
+    "dateLabel": "The 1990s",
+    "room": "Culture story",
+    "target": "/stories/the-wnbas-first-saturday/"
+  },
+  {
     "id": "story-thirty-two-megabytes",
     "kind": "story",
     "title": "Thirty-two megabytes for the bus ride",
@@ -340,6 +367,15 @@
     "dateLabel": "The 1990s",
     "room": "Tech story",
     "target": "/stories/thirty-two-megabytes/"
+  },
+  {
+    "id": "story-toy-story-one-frame-at-a-time",
+    "kind": "story",
+    "title": "Toy Story, one frame at a time",
+    "teaser": "A toy’s plastic shine began with choices about surfaces and lighting. Then Pixar had to turn the scene into a frame, thousands of times over.",
+    "dateLabel": "The 1990s",
+    "room": "Movies & TV story",
+    "target": "/stories/toy-story-one-frame-at-a-time/"
   },
   {
     "id": "story-webtv-on-the-sofa",
@@ -970,6 +1006,24 @@
     "dateLabel": "1983 design · 1990s use",
     "room": "Object archive",
     "target": "/archive/objects/tr-909/"
+  },
+  {
+    "id": "dreamcast-vmu",
+    "kind": "object",
+    "title": "Sega Dreamcast Visual Memory Unit",
+    "teaser": "The screen is visible through the controller. The buttons are for what happens after you pull the card out.",
+    "dateLabel": "1999 · US era of use",
+    "room": "Object archive",
+    "target": "/archive/objects/dreamcast-vmu/"
+  },
+  {
+    "id": "sparcstation-20",
+    "kind": "object",
+    "title": "Sun SPARCstation 20 workstation",
+    "teaser": "The workstation could sit on a desk or work as part of a group. Pixar needed the group.",
+    "dateLabel": "1994–1999 · era of use",
+    "room": "Object archive",
+    "target": "/archive/objects/sparcstation-20/"
   },
   {
     "id": "event-mandela-released",

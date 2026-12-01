@@ -375,5 +375,27 @@
       "connected-photo-game-boy-pocket",
       "connected-game-boy"
     ]
+  },
+  "qv10-in-the-photo-lab": {
+    "kind": "image",
+    "src": "/assets/media/expansion/digital-camera.jpg",
+    "alt": "Casio QV-10.",
+    "width": 960,
+    "height": 698,
+    "credit": "Morio",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casio_QV-10_CP%2B_2011.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "reviewedAt": "2026-10-29",
+    "caption": "Casio QV-10. The swivel lens and separate LCD supported framing and reviewing on the same device. The manual also shows playback over a video cable.",
+    "depictedSubject": "Casio QV-10",
+    "usageTerms": "CC BY-SA 3.0",
+    "eraNote": "1995–1999 · era of use",
+    "sourceIdentity": "https://commons.wikimedia.org/wiki/File:Casio_QV-10_CP%2B_2011.jpg",
+    "sha256": "17b125439c84f7c97f9bd0ac414bc7666dc5418916b739f9ad5d93ff99de2863",
+    "sourceIds": [
+      "sprint-qv10",
+      "dec-qv10-manual"
+    ]
   }
 }

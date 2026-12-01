@@ -1,4 +1,4 @@
-<!-- story: {"id": "friday-at-the-video-store", "title": "Friday night at the video store", "category": "movies-tv", "summary": "The new-release shelf is nearly empty. Everyone still has an opinion about what to rent.", "art": "blockbuster-store", "objectIds": ["blockbuster-store", "vhs-tape", "crt-television"], "sourceIds": ["polish-viacom-1997"], "topics": ["film", "video-store"], "publishedAt": "2026-09-27", "updatedAt": "2026-11-05", "relatedStoryIds": ["horror-knew-the-rules", "summer-at-the-multiplex"]} -->
+<!-- story: {"id": "friday-at-the-video-store", "title": "Friday night at the video store", "category": "movies-tv", "summary": "The new-release shelf is nearly empty. Everyone still has an opinion about what to rent.", "art": "blockbuster-store", "objectIds": ["blockbuster-store", "vhs-tape", "crt-television"], "sourceIds": ["polish-viacom-1997"], "topics": ["film", "video-store"], "publishedAt": "2026-09-27", "updatedAt": "2026-12-01", "relatedStoryIds": ["horror-knew-the-rules", "summer-at-the-multiplex", "toy-story-one-frame-at-a-time"]} -->
 
 ## The new-release wall had other plans
 
@@ -14,9 +14,15 @@ Browsing was social. One person recognized a performer, another remembered a tra
 
 The shop’s arrangement shaped those encounters. Genre sections made a search manageable while also placing unexpected neighbors within reach. Walking toward one part of the store could produce a distraction that changed the plan.
 
-Put Jurassic Park beside Clueless on an imaginary rental counter. One offers a big creature spectacle; the other a social comedy whose clothes and language are part of the fun. A group can agree that both are good and still fail to agree on what tonight should be. These are illustrative choices, not an inventory recovered from a particular branch.
+Put *Jurassic Park* beside *Clueless* on an imaginary rental counter. One cover promises a creature spectacle. The other offers a comedy whose clothes and slang are part of the pleasure. If the cassette is gone, the display box can still stand upright on the shelf making its case. The group has to pick a movie from the stock that’s left.
 
-The physical copies make that disagreement practical. A display box can remain on the shelf while every rentable cassette is out. A recommendation therefore has two questions attached: does the group want it, and can the shop actually hand it over?
+| On the shelf or counter | What it tells you |
+| --- | --- |
+| Display box | The title and the store’s way of selling the evening to you. |
+| Rentable copy | Whether somebody can take that film home now. |
+| Checkout record | The copy that went out and the terms of the loan. |
+
+The contrast makes the arrival of a film like [Toy Story](/stories/toy-story-one-frame-at-a-time/) easier to picture. Its animation depended on a farm of networked workstations. Once a film reached the rental shelf on [VHS](/archive/objects/vhs-tape/), watching it at home took a working VCR and a cassette the previous customer had returned.
 
 ## The rental continues after the credits
 

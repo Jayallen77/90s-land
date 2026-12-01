@@ -1,4 +1,4 @@
-<!-- story: {"id":"thirty-two-megabytes","title":"Thirty-two megabytes for the bus ride","category":"tech","summary":"The 1998 Rio PMP300 traded the spinning disc for flash memory. Its small capacity made the playlist a decision you finished at the PC.","art":"rio-pmp300","sourceIds":["connected-rio","connected-rio-manual","connected-mp3","connected-mp3-paper"],"objectIds":["rio-pmp300","discman","cdr-spindle"],"topics":["mp3","rio","digital audio","portable","playlist"],"relatedStoryIds":["from-mixtape-to-file","minidisc-small-door"],"publishedAt":"2026-11-06","updatedAt":"2026-11-06"} -->
+<!-- story: {"id": "thirty-two-megabytes", "title": "Thirty-two megabytes for the bus ride", "category": "tech", "summary": "The 1998 Rio PMP300 traded the spinning disc for flash memory. Its small capacity made the playlist a decision you finished at the PC.", "art": "rio-pmp300", "sourceIds": ["connected-rio", "connected-rio-manual", "connected-mp3", "connected-mp3-paper", "dec-napster-history"], "objectIds": ["rio-pmp300", "discman", "cdr-spindle"], "topics": ["mp3", "rio", "digital audio", "portable", "playlist"], "relatedStoryIds": ["from-mixtape-to-file", "minidisc-small-door", "napster-the-song-and-the-search"], "publishedAt": "2026-11-06", "updatedAt": "2026-12-01"} -->
 
 ## The music travels. Most of the library stays home.
 
@@ -23,6 +23,12 @@ Bitrate turns a storage number into a duration. In the worked example below, a f
 The calculation is simple: seconds × kilobits per second ÷ 8 gives kilobytes; divide by 1,000 for decimal megabytes. The tool uses decimal units throughout. Real files and players consume space beyond that payload, so treat its result as an upper bound rather than a transfer guarantee.
 
 At 64 kbps, the theoretical running time doubles. That is also a different audio-quality choice. Perceptual coding reduces the data needed to represent sound by exploiting how hearing works; a lower number does not promise transparent results for every voice, cymbal or dense arrangement. Listen to the actual encode before committing a favorite recording to the smaller file.
+
+## Finding a file and fitting it are different jobs
+
+Suppose you’ve set aside four four-minute tracks at 128 kbps. Their audio totals 15.36 decimal MB. Add a 12-minute live recording at the same bitrate and it uses another 11.52 MB, leaving only 5.12 MB of the nominal 32. The long track replaces three short ones in the storage budget, even though it occupies just one line on your list.
+
+By 1999, [Napster’s search](/stories/napster-the-song-and-the-search/) made the queue of possible tracks feel much larger. The Rio still made you decide which few would get out the door. A compelling reason to take a live version could be worth more than three extra options.
 
 ## A file is not an audio CD track
 

@@ -564,7 +564,7 @@
     "type": "highlights",
     "path": "/archive/objects/",
     "title": "The object archive",
-    "summary": "67 objects, interfaces, and recreations from the 1990s.",
+    "summary": "69 objects, interfaces, and recreations from the 1990s.",
     "tags": [
       "objects",
       "archive"
@@ -730,7 +730,8 @@
     ],
     "artifactIds": [
       "memory-card",
-      "playstation-hardware"
+      "playstation-hardware",
+      "dreamcast-vmu"
     ],
     "randomEligible": false
   },
@@ -886,6 +887,22 @@
       "minidisc",
       "cassette",
       "discman"
+    ],
+    "randomEligible": false
+  },
+  {
+    "id": "story-napster-the-song-and-the-search",
+    "type": "stories",
+    "path": "/stories/napster-the-song-and-the-search/",
+    "title": "Napster put the song in a search box",
+    "summary": "Type a title and see what other listeners have. Napster made finding a track feel immediate, even when getting the file took longer.",
+    "tags": [
+      "music"
+    ],
+    "artifactIds": [
+      "rio-pmp300",
+      "cdr-spindle",
+      "family-pc"
     ],
     "randomEligible": false
   },
@@ -1125,6 +1142,22 @@
     "randomEligible": false
   },
   {
+    "id": "story-the-memory-card-with-a-screen",
+    "type": "stories",
+    "path": "/stories/the-memory-card-with-a-screen/",
+    "title": "The memory card with a screen",
+    "summary": "The Dreamcast VMU saved a game, displayed information through the controller, and could take a tiny version of Sonic Adventure out of the living room.",
+    "tags": [
+      "games"
+    ],
+    "artifactIds": [
+      "dreamcast-vmu",
+      "dreamcast",
+      "memory-card"
+    ],
+    "randomEligible": false
+  },
+  {
     "id": "story-the-photo-lab-gap",
     "type": "stories",
     "path": "/stories/the-photo-lab-gap/",
@@ -1137,7 +1170,8 @@
       "disposable-camera",
       "digital-camera",
       "floppy-disk",
-      "family-pc"
+      "family-pc",
+      "crt-television"
     ],
     "randomEligible": false
   },
@@ -1170,6 +1204,20 @@
     "randomEligible": false
   },
   {
+    "id": "story-the-wnbas-first-saturday",
+    "type": "stories",
+    "path": "/stories/the-wnbas-first-saturday/",
+    "title": "The WNBA’s first Saturday",
+    "summary": "On June 21, 1997, Penny Toler put the first points on the board at the Forum. The opening broadcast introduced two teams and a season still to play.",
+    "tags": [
+      "culture"
+    ],
+    "artifactIds": [
+      "crt-television"
+    ],
+    "randomEligible": false
+  },
+  {
     "id": "story-thirty-two-megabytes",
     "type": "stories",
     "path": "/stories/thirty-two-megabytes/",
@@ -1182,6 +1230,21 @@
       "rio-pmp300",
       "discman",
       "cdr-spindle"
+    ],
+    "randomEligible": false
+  },
+  {
+    "id": "story-toy-story-one-frame-at-a-time",
+    "type": "stories",
+    "path": "/stories/toy-story-one-frame-at-a-time/",
+    "title": "Toy Story, one frame at a time",
+    "summary": "A toy’s plastic shine began with choices about surfaces and lighting. Then Pixar had to turn the scene into a frame, thousands of times over.",
+    "tags": [
+      "movies-tv"
+    ],
+    "artifactIds": [
+      "sparcstation-20",
+      "vhs-tape"
     ],
     "randomEligible": false
   },
@@ -2343,6 +2406,42 @@
     ],
     "artifactIds": [
       "tr-909"
+    ],
+    "randomEligible": false
+  },
+  {
+    "id": "object-dreamcast-vmu",
+    "type": "objects",
+    "path": "/archive/objects/dreamcast-vmu/",
+    "title": "Sega Dreamcast Visual Memory Unit",
+    "summary": "The screen is visible through the controller. The buttons are for what happens after you pull the card out.",
+    "tags": [
+      "dreamcast",
+      "sega",
+      "vmu",
+      "chao",
+      "memory card"
+    ],
+    "artifactIds": [
+      "dreamcast-vmu"
+    ],
+    "randomEligible": false
+  },
+  {
+    "id": "object-sparcstation-20",
+    "type": "objects",
+    "path": "/archive/objects/sparcstation-20/",
+    "title": "Sun SPARCstation 20 workstation",
+    "summary": "The workstation could sit on a desk or work as part of a group. Pixar needed the group.",
+    "tags": [
+      "unix",
+      "sun",
+      "sparcstation",
+      "pixar",
+      "renderman"
+    ],
+    "artifactIds": [
+      "sparcstation-20"
     ],
     "randomEligible": false
   },

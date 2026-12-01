@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-06",
+  "checkedAt": "2026-12-01",
   "items": [
     {
       "id": "family-pc",
@@ -1076,6 +1076,26 @@
       "checkedAt": "2026-11-06",
       "method": "Original source metadata, license and local visual subject review",
       "adaptation": "CC BY-SA 3.0; original source preserved, resized and encoded as WebP without cropping."
+    },
+    {
+      "id": "dreamcast-vmu",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sega-Dreamcast-VMU.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "credit": "Evan-Amos",
+      "checkedAt": "2026-12-01",
+      "method": "Original source metadata, license and local visual subject review",
+      "adaptation": "Resized and converted to WebP without cropping."
+    },
+    {
+      "id": "sparcstation-20",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SPARCstation_20_Front.webp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Logg Tandy",
+      "checkedAt": "2026-12-01",
+      "method": "Original source metadata, license and local visual subject review",
+      "adaptation": "Transparency composited onto white, resized and converted to WebP without cropping. Adaptation distributed under CC BY-SA 4.0."
     }
   ]
 }

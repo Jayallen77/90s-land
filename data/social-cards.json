@@ -408,12 +408,12 @@
       }
     },
     "/archive/objects/": {
-      "src": "/assets/generated/share/object-archive-d66f76f31501.jpg",
+      "src": "/assets/generated/share/object-archive-43e2c9fde1b4.jpg",
       "width": 1200,
       "height": 630,
       "alt": "90s.land sharing card: The object archive. Original graphic.",
-      "inputDigest": "d66f76f31501165b4571d4ecfbfea0bdd938def89b152e22f7960f2853437115",
-      "sha256": "8419d96c982ea602a85e9baf671f4dfd6e6022716037eb6c5821cf814aa479e4",
+      "inputDigest": "43e2c9fde1b41b2842b04a738d9c1f46d22c8e7ee95bd5bbc2d47dfeb2b011d5",
+      "sha256": "3a9b5409986402ce0c94373feba518738c94898b4b3a85c72bf2d2cb136d1992",
       "visual": {
         "src": null,
         "credit": "90s.land · original graphic",
@@ -701,6 +701,20 @@
         "label": "STORY PHOTOGRAPH"
       }
     },
+    "/stories/napster-the-song-and-the-search/": {
+      "src": "/assets/generated/share/story-napster-the-song-and-the-search-d842085d9c7c.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "90s.land sharing card: Napster put the song in a search box. Explanatory diagram.",
+      "inputDigest": "d842085d9c7c63c941f3c75cae0e6120cf93ee3bea28869ebcd97bc402464470",
+      "sha256": "4011e6d0fc986c73a92d692200f66c2d975cf72b081ff45e51ca83c936ee2583",
+      "visual": {
+        "src": "/assets/media/behind-the-screen/napster-search-and-transfer.png",
+        "credit": "90s.land",
+        "license": "Original 90s.land artwork",
+        "label": "EXPLANATORY DIAGRAM"
+      }
+    },
     "/stories/one-more-challenger/": {
       "src": "/assets/generated/share/story-one-more-challenger-5f9cf0934ce6.jpg",
       "width": 1200,
@@ -911,6 +925,20 @@
         "label": "STORY PHOTOGRAPH"
       }
     },
+    "/stories/the-memory-card-with-a-screen/": {
+      "src": "/assets/generated/share/story-the-memory-card-with-a-screen-1ca1ed285772.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "90s.land sharing card: The memory card with a screen. Story photograph.",
+      "inputDigest": "1ca1ed285772986ed2f3336d8b1f3100da198496538e102d992658a6d7ef51b4",
+      "sha256": "07d4415fc45095b44ca9174fe4ae910ba067ba41671232784dd96f593d1b8d8a",
+      "visual": {
+        "src": "/assets/media/behind-the-screen/dreamcast-vmu.webp",
+        "credit": "Evan-Amos",
+        "license": "Public domain",
+        "label": "STORY PHOTOGRAPH"
+      }
+    },
     "/stories/the-photo-lab-gap/": {
       "src": "/assets/generated/share/story-the-photo-lab-gap-dd4f74c2f693.jpg",
       "width": 1200,
@@ -953,6 +981,20 @@
         "label": "STORY PHOTOGRAPH"
       }
     },
+    "/stories/the-wnbas-first-saturday/": {
+      "src": "/assets/generated/share/story-the-wnbas-first-saturday-c2f28b866a76.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "90s.land sharing card: The WNBA’s first Saturday. Explanatory diagram.",
+      "inputDigest": "c2f28b866a764ce496f2f01a8b1a3d89cf6b85eb5e4d61ce43e23690f6b2c00a",
+      "sha256": "095159626a94e40440dcce9b03b51fc8a7979f09bc65298f09e43ebdc6748bb6",
+      "visual": {
+        "src": "/assets/media/behind-the-screen/wnba-inaugural-score.png",
+        "credit": "90s.land",
+        "license": "Original 90s.land artwork",
+        "label": "EXPLANATORY DIAGRAM"
+      }
+    },
     "/stories/thirty-two-megabytes/": {
       "src": "/assets/generated/share/story-thirty-two-megabytes-92ee7f77c537.jpg",
       "width": 1200,
@@ -964,6 +1006,20 @@
         "src": "/assets/media/connected/rio-pmp300.webp",
         "credit": "rfdigitalwpg",
         "license": "CC BY 2.0",
+        "label": "STORY PHOTOGRAPH"
+      }
+    },
+    "/stories/toy-story-one-frame-at-a-time/": {
+      "src": "/assets/generated/share/story-toy-story-one-frame-at-a-time-4b008f4278cf.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "90s.land sharing card: Toy Story, one frame at a time. Story photograph.",
+      "inputDigest": "4b008f4278cfaa7eebe504fd9ed9ecfd2e99c02edf381200f78b58b6c73db9ee",
+      "sha256": "c54ca00be504080e9519733adea2e6a6099935020634afbe31ea824d94be8448",
+      "visual": {
+        "src": "/assets/media/behind-the-screen/sparcstation-20.webp",
+        "credit": "Logg Tandy",
+        "license": "CC BY-SA 4.0",
         "label": "STORY PHOTOGRAPH"
       }
     },
@@ -1944,6 +2000,34 @@
         "src": "/assets/media/connected/tr-909.webp",
         "credit": "Emhoo; edit by Metoc",
         "license": "CC BY-SA 3.0",
+        "label": "OBJECT FROM THE COLLECTION"
+      }
+    },
+    "/archive/objects/dreamcast-vmu/": {
+      "src": "/assets/generated/share/object-dreamcast-vmu-f7d4db78434a.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "90s.land sharing card: Sega Dreamcast Visual Memory Unit. Object from the collection.",
+      "inputDigest": "f7d4db78434a948c759a919ec2f7195de703a3b5d1749e94948a3dfc98395d7e",
+      "sha256": "6545b7cf25c245c88520f8f4adbd41fc415a836468113923767c0b9af81c2264",
+      "visual": {
+        "src": "/assets/media/behind-the-screen/dreamcast-vmu.webp",
+        "credit": "Evan-Amos",
+        "license": "Public domain",
+        "label": "OBJECT FROM THE COLLECTION"
+      }
+    },
+    "/archive/objects/sparcstation-20/": {
+      "src": "/assets/generated/share/object-sparcstation-20-0cfc83f0eec9.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "90s.land sharing card: Sun SPARCstation 20 workstation. Object from the collection.",
+      "inputDigest": "0cfc83f0eec9b70a62791ebad21ccab8d7b59a9247c9e6b427e832af10650fdf",
+      "sha256": "8f56c18b9db1dfe7c90d11c176e656ab62985612f0319a7219e0ec423113a991",
+      "visual": {
+        "src": "/assets/media/behind-the-screen/sparcstation-20.webp",
+        "credit": "Logg Tandy",
+        "license": "CC BY-SA 4.0",
         "label": "OBJECT FROM THE COLLECTION"
       }
     }

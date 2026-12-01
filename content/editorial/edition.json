@@ -1,42 +1,42 @@
 {
-  "title": "Bring a friend",
-  "intro": "Trade a Pokémon. Take the other side of the cabinet. Send a message, share a record, watch a team keep the next moment alive. This edition follows the things we did together—and the small machines that made them possible.",
-  "feature": "pokemon-needed-a-friend",
+  "title": "Behind the screen",
+  "intro": "Follow a film frame from Pixar’s workstations to the theater. Look down at a Dreamcast controller, watch the WNBA’s first tip-off, and trace the trip an MP3 took before it reached your headphones.",
+  "feature": "the-memory-card-with-a-screen",
   "picks": [
-    "one-more-challenger",
-    "french-house-in-the-filter",
-    "thirty-two-megabytes",
-    "texting-on-twelve-keys",
-    "the-team-behind-the-1999-final",
-    "holiday-toys-that-answered-back",
-    "from-mixtape-to-file",
-    "same-time-next-week"
+    "toy-story-one-frame-at-a-time",
+    "napster-the-song-and-the-search",
+    "the-wnbas-first-saturday",
+    "the-photo-lab-gap",
+    "fifteen-blocks-of-memory",
+    "same-time-next-week",
+    "friday-at-the-video-store",
+    "from-mixtape-to-file"
   ],
   "collections": {
     "/zones/games/": {
-      "title": "The other player changes the game",
-      "intro": "Trade through the original Cable Club, learn the arcade’s six-button language, then compare the machines on the couch. The next move belongs to somebody else.",
-      "feature": "pokemon-needed-a-friend"
+      "title": "The controller had a window",
+      "intro": "Give a Chao 128 blocks, see why the VMU could work with flat batteries, and compare the card with the one you carried for PlayStation.",
+      "feature": "the-memory-card-with-a-screen"
     },
     "/zones/music/": {
-      "title": "A loop. A sequence. A reason to listen again.",
-      "intro": "Try a three-record French-house route, follow a sample to its source and build a timed side. These guides give the next listen a particular job.",
-      "feature": "french-house-in-the-filter"
+      "title": "How did you find that song?",
+      "intro": "Follow Napster’s list of filenames, build a timed mix, or hear how Stardust turned one sample into the center of a record.",
+      "feature": "napster-the-song-and-the-search"
     },
     "/zones/tv-movies/": {
-      "title": "An evening takes some arranging",
-      "intro": "Choose a rental, check the broadcast schedule and find out what a summer release calendar actually promises. A screen is only one part of making an evening happen.",
-      "feature": "friday-at-the-video-store"
+      "title": "From a frame to a Friday night",
+      "intro": "See how Pixar gave plastic its shine, then follow a film from the theater to the rental shelf and the household VCR.",
+      "feature": "toy-story-one-frame-at-a-time"
     },
     "/zones/tech-toys/": {
-      "title": "Make the small machine do the work",
-      "intro": "Budget an MP3 player’s 32 MB, compare two ways to type HELLO and trace a file between computers. Try the limits as well as reading about them.",
+      "title": "The whole job took more than one machine",
+      "intro": "A reload at the PC sent songs to the Rio. A cable put a Casio’s pictures on a television. The links between devices helped decide what you could carry or show.",
       "feature": "thirty-two-megabytes"
     },
     "/zones/culture/": {
-      "title": "Give the familiar picture its full story",
-      "intro": "Follow the team behind the 1999 final, identify an actual 1997 electronic pet and read the authorship behind a garment. The details make the memory more interesting.",
-      "feature": "the-team-behind-the-1999-final"
+      "title": "Watch the opening minutes",
+      "intro": "Meet the WNBA through its first broadcast, then follow the clearance, save and shot that decided the 1999 Women’s World Cup.",
+      "feature": "the-wnbas-first-saturday"
     },
     "/zones/fashion/": {
       "title": "The garment carries a reference",
@@ -70,9 +70,9 @@
     }
   },
   "objectIds": [
-    "game-boy-pocket",
-    "genesis-controller",
-    "technics-turntable",
-    "answering-machine"
+    "digital-camera",
+    "vhs-tape",
+    "cdr-spindle",
+    "crt-television"
   ]
 }

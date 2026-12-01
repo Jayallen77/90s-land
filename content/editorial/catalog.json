@@ -2978,6 +2978,168 @@
       "url": "https://www.musicradar.com/news/tech/alan-braxe-interview-and-video-studio-tour-566211",
       "scope": "First-person producer interview, published October 26, 2012 from an earlier studio visit. Braxe identifies the Chaka Khan Fate sample, E-mu SP-1200, TR-909 drums, Korg Trident bass and Benjamin Diamond vocal used for Music Sounds Better With You. Supports that specific record, not every French-house production.",
       "checkedAt": "2026-11-06"
+    },
+    {
+      "id": "dec-pixar-history",
+      "title": "Our Story: 1995",
+      "publisher": "Pixar Animation Studios",
+      "url": "https://www.pixar.com/our-story",
+      "scope": "Pixar dates the US theatrical release of Toy Story and identifies the film as the first fully computer-animated feature.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-pixar-film",
+      "title": "Toy Story",
+      "publisher": "Pixar Animation Studios",
+      "url": "https://www.pixar.com/toy-story",
+      "scope": "Studio synopsis and production art for the original 1995 feature. No film images are reproduced here.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-pixar-exhibit",
+      "title": "Explore the production pipeline",
+      "publisher": "Museum of Science and Pixar",
+      "url": "https://sciencebehindpixar.org/explore",
+      "scope": "Distinguishes modeling, rigging, surfaces, cameras, animation, lighting and rendering. Describes the studio workflow in general rather than an exact 1995 software recipe.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-renderman",
+      "title": "The Evolution of RenderMan",
+      "publisher": "Pixar RenderMan",
+      "url": "https://renderman.pixar.com/the-evolution-of-renderman",
+      "scope": "Studio history identifies the Reyes rendering approach used to make Toy Story.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-sun-renderfarm",
+      "title": "Pixar and the Sun rendering farm",
+      "publisher": "Electronics Australia, March 1996",
+      "url": "https://www.worldradiohistory.com/AUSTRALIA/Electronics-Australia/EA-1996-03.pdf#page=101",
+      "scope": "Contemporary report identifies an array of SPARCstation 20s, a SPARCserver 1000 and the Solaris environment used with RenderMan. It does not establish the provenance of the photographed unit.",
+      "checkedAt": "2026-12-01",
+      "type": "contemporary"
+    },
+    {
+      "id": "dec-sparc-collection",
+      "title": "Sun SPARCstation 20 collection entry",
+      "publisher": "Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/20657/Sun-SPARCstation-20/",
+      "scope": "Collection description identifies the low-profile Sun workstation, introduced in 1994, and its place in the SPARCstation line.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-vmu-manual",
+      "title": "Visual Memory Unit instruction manual",
+      "publisher": "SEGA, scan preserved by Dreamcast Wiki",
+      "url": "https://dreamcast.wiki/wiki/images/9/91/Vmu_Manual.pdf",
+      "scope": "Original manual describes the controller connection, 200 user blocks, mini-game and clock modes, CR2032 cells and use as attached storage when batteries are exhausted.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-sonic-manual",
+      "title": "Sonic Adventure instruction manual",
+      "publisher": "SEGA, scan preserved by Digital Press",
+      "url": "https://www.digitpress.com/library/manuals/dreamcast/sonic_adventure.pdf",
+      "scope": "Original Dreamcast manual distinguishes the 10-block game save, Chao data and 128-block free-space requirement for Chao Adventure. See the opening note and the Chao sections.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-napster-opinion",
+      "title": "A&M Records, Inc. v. Napster, Inc., 239 F.3d 1004",
+      "publisher": "US Court of Appeals for the Ninth Circuit, opinion reproduced by Justia",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/F3/239/1004/636120/",
+      "scope": "The February 2001 opinion describes original Napster search, the central file-name index and direct transfers. It affirms key findings and remands for an injunction with narrower terms.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-napster-history",
+      "title": "Technology and the Music Industry",
+      "publisher": "PBS Frontline",
+      "url": "https://www.pbs.org/wgbh/frontline/wgbh/pages/frontline/shows/music/inside/cron.html",
+      "scope": "Music-industry chronology places the original Napster in 1999. Sources differ on the launch month, so this feature gives year precision only.",
+      "checkedAt": "2026-12-01",
+      "type": "secondary"
+    },
+    {
+      "id": "dec-wnba-timeline",
+      "title": "WNBA History Timeline",
+      "publisher": "WNBA",
+      "url": "https://www.wnba.com/news/wnba-history-timeline-2012/1000",
+      "scope": "League record identifies the inaugural game, Toler’s first basket with 19:01 on the clock, the 67–57 result, the game ball and the 65–51 championship result.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-wnba-broadcast",
+      "title": "First-ever WNBA game: June 21, 1997",
+      "publisher": "WNBA official video archive",
+      "url": "https://www.youtube.com/watch?v=l3lreufKEac",
+      "scope": "Full archival broadcast of the Los Angeles Sparks and New York Liberty opener. The article links out to the recording.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-liberty-notes",
+      "title": "Liberty vs. Sparks game notes, June 21, 2026",
+      "publisher": "New York Liberty",
+      "url": "https://cdn.wnba.com/sites/1611661313/2026/06/NY-Liberty-Game-Notes-6.21.26-at-LAS.pdf#page=11",
+      "scope": "Team’s archival retrospective lists the eight inaugural teams and confirms the first game and final score.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-wnba-formation",
+      "title": "The Formation of the WNBA",
+      "publisher": "WNBA",
+      "url": "https://www.wnba.com/news/formation-of-the-wnba",
+      "scope": "League history dates the 1996 announcement and identifies charter cities and Olympic and collegiate players involved in the first season.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-wnba-playoffs",
+      "title": "1997 WNBA Playoffs",
+      "publisher": "WNBA",
+      "url": "https://www.wnba.com/playoffs/1997",
+      "scope": "Playoff history confirms Houston’s single-game win over New York for the first championship.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-qv10-manual",
+      "title": "QV-10 owner’s manual",
+      "publisher": "Casio, archived English manual",
+      "url": "https://fc.darty.com/notices/PDF/4710/manuel_1.pdf",
+      "scope": "Casio describes 96 memory pages, playback, deleting images and the supplied video cable for viewing images on a TV. The camera guide separately describes computer transfer with the QV-Link kit.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-photo-vmu",
+      "title": "Sega-Dreamcast-VMU.jpg",
+      "publisher": "Evan-Amos",
+      "url": "https://commons.wikimedia.org/wiki/File:Sega-Dreamcast-VMU.jpg",
+      "scope": "North American Sega Dreamcast VMU, cap removed. Reference photograph made in 2016. Resized and converted to WebP without cropping.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
+    },
+    {
+      "id": "dec-photo-sparcstation",
+      "title": "SPARCstation 20 Front.webp",
+      "publisher": "Logg Tandy",
+      "url": "https://commons.wikimedia.org/wiki/File:SPARCstation_20_Front.webp",
+      "scope": "Sun SPARCstation 20, a 1994 model photographed by Logg Tandy in 2024. The photographer corrected the case color. Resized and set on white for 90s.land under CC BY-SA 4.0. Transparency composited onto white, resized and converted to WebP without cropping. Adaptation distributed under CC BY-SA 4.0.",
+      "checkedAt": "2026-12-01",
+      "type": "primary"
     }
   ],
   "events": [

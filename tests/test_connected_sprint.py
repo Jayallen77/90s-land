@@ -10,7 +10,8 @@ from check_polish import assess
 class ConnectedSprintTests(unittest.TestCase):
  def test_growth_is_explicit_and_original_decisions_survive(self):
   self.assertEqual(check()['errors'],[])
-  self.assertEqual(len(model.introduced_routes()),11)
+  active={route['path'] for route in model.all_routes() if route['type']!='redirects'}
+  self.assertEqual(active-set(model.PUBLICATION['originalRoutes']),model.introduced_routes())
   self.assertFalse(model.introduced_routes() & set(model.PUBLICATION['originalRoutes']))
   self.assertEqual(len(model.PUBLICATION['originalRoutes']),779)
   self.assertEqual(len(model.PUBLICATION['redirects']),311)

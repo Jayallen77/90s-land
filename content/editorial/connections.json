@@ -97,6 +97,10 @@
   ],
   "/stories/fifteen-blocks-of-memory/": [
     {
+      "url": "/stories/the-memory-card-with-a-screen/",
+      "reason": "See Sega’s different solution: a save accessory with a screen, controls and its own clock."
+    },
+    {
       "url": "/archive/objects/memory-card/",
       "reason": "See the actual connector and the card that carries the budget."
     },
@@ -110,6 +114,10 @@
     }
   ],
   "/stories/friday-at-the-video-store/": [
+    {
+      "url": "/stories/toy-story-one-frame-at-a-time/",
+      "reason": "See the work that happened before an animated film reached the theater and, later, the rental shelf."
+    },
     {
       "url": "/archive/objects/vhs-tape/",
       "reason": "Rewinding and recording over a tape do different things."
@@ -257,6 +265,10 @@
   ],
   "/stories/same-time-next-week/": [
     {
+      "url": "/stories/the-wnbas-first-saturday/",
+      "reason": "Compare a fixed TV block with the timing of a live basketball game."
+    },
+    {
       "url": "/archive/objects/vhs-tape/",
       "reason": "The cassette is the container for rearranging a broadcast appointment."
     },
@@ -398,7 +410,7 @@
   "/stories/the-photo-lab-gap/": [
     {
       "url": "/archive/objects/digital-camera/",
-      "reason": "Identify the actual QV-10 and its review screen."
+      "reason": "Look at the original QV-10 and see how it previewed photos or sent them to another screen."
     },
     {
       "url": "/archive/objects/disposable-camera/",
@@ -637,6 +649,10 @@
   ],
   "/archive/objects/crt-television/": [
     {
+      "url": "/stories/the-wnbas-first-saturday/",
+      "reason": "Watch how a live telecast introduces a brand-new league as play begins."
+    },
+    {
       "url": "/stories/same-time-next-week/",
       "reason": "The shared screen becomes a recurring appointment."
     },
@@ -714,6 +730,14 @@
     }
   ],
   "/archive/objects/dreamcast/": [
+    {
+      "url": "/archive/objects/dreamcast-vmu/",
+      "reason": "Look at the removable screen and controls without the controller around them."
+    },
+    {
+      "url": "/stories/the-memory-card-with-a-screen/",
+      "reason": "See what Sonic Adventure could send to the portable unit."
+    },
     {
       "url": "/timeline/1999/#defining-moments",
       "reason": "Place the US launch among the year’s other defining moments."
@@ -1062,7 +1086,7 @@
   "/archive/objects/digital-camera/": [
     {
       "url": "/stories/the-photo-lab-gap/",
-      "reason": "The QV-10 changes when the photographer gets an answer."
+      "reason": "Trace the difference between checking a picture, showing it on a TV, and taking home prints."
     },
     {
       "url": "/archive/objects/disposable-camera/",
@@ -1133,6 +1157,10 @@
   ],
   "/stories/thirty-two-megabytes/": [
     {
+      "url": "/stories/napster-the-song-and-the-search/",
+      "reason": "Follow the route an MP3 could take before you had to fit it on the Rio."
+    },
+    {
       "url": "/archive/objects/rio-pmp300/",
       "reason": "Inspect the identified 1998 player and its desk-to-pocket transfer workflow."
     },
@@ -1201,6 +1229,10 @@
   ],
   "/archive/objects/rio-pmp300/": [
     {
+      "url": "/stories/napster-the-song-and-the-search/",
+      "reason": "Follow the file’s trip before it reaches the player."
+    },
+    {
       "url": "/stories/thirty-two-megabytes/",
       "reason": "Change bitrate and track length in the storage calculator."
     },
@@ -1217,6 +1249,82 @@
     {
       "url": "/archive/objects/mpc-2000/",
       "reason": "Compare a rhythm composer with a machine that can record and sequence samples."
+    }
+  ],
+  "/stories/toy-story-one-frame-at-a-time/": [
+    {
+      "url": "/archive/objects/sparcstation-20/",
+      "reason": "See the actual workstation model identified in a period account of Pixar’s render farm."
+    },
+    {
+      "url": "/timeline/1995/?month=11#event-film-toy-story-1995",
+      "reason": "Put the US theatrical opening in its November calendar."
+    },
+    {
+      "url": "/stories/friday-at-the-video-store/",
+      "reason": "Follow a film from its theatrical run to the cassette you could bring home."
+    }
+  ],
+  "/stories/the-memory-card-with-a-screen/": [
+    {
+      "url": "/archive/objects/dreamcast-vmu/",
+      "reason": "Inspect the screen, controls and connector in a reference photograph."
+    },
+    {
+      "url": "/timeline/1999/?month=09#event-dreamcast-us",
+      "reason": "Find Sega’s 9/9/99 launch in the US timeline."
+    },
+    {
+      "url": "/stories/fifteen-blocks-of-memory/",
+      "reason": "Compare the choices a 15-block PlayStation card asked you to make."
+    }
+  ],
+  "/stories/napster-the-song-and-the-search/": [
+    {
+      "url": "/stories/thirty-two-megabytes/",
+      "reason": "Use the calculator to see how much of that desktop music library fit on a Rio."
+    },
+    {
+      "url": "/archive/objects/cdr-spindle/",
+      "reason": "Compare the files you shared with the audio disc you could take to the car."
+    },
+    {
+      "url": "/stories/aol-flat-rate/",
+      "reason": "Before the file could travel, the computer needed a connection."
+    }
+  ],
+  "/stories/the-wnbas-first-saturday/": [
+    {
+      "url": "/timeline/1997/?month=06#event-wnba-first-game",
+      "reason": "See the inaugural matchup in the archive’s June 1997 calendar."
+    },
+    {
+      "url": "/stories/same-time-next-week/",
+      "reason": "Compare the timing of a live game with a scheduled Saturday TV block."
+    },
+    {
+      "url": "/stories/the-team-behind-the-1999-final/",
+      "reason": "Follow another defining 90s sports broadcast past its most replayed moment."
+    }
+  ],
+  "/archive/objects/dreamcast-vmu/": [
+    {
+      "url": "/stories/the-memory-card-with-a-screen/",
+      "reason": "Work out the space needed before taking a Chao out of the garden."
+    },
+    {
+      "url": "/archive/objects/dreamcast/",
+      "reason": "See the controller where the VMU sat and how the cable fit the room."
+    }
+  ],
+  "/archive/objects/sparcstation-20/": [
+    {
+      "url": "/stories/toy-story-one-frame-at-a-time/",
+      "reason": "Follow the work from model and light to the frame the workstation rendered."
+    },
+    {
+      "url": "/archive/objects/family-pc/",
+      "reason": "Compare a studio workstation’s task with a computer shared at home."
     }
   ]
 }

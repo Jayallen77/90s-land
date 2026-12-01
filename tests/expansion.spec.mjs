@@ -2,7 +2,7 @@ import {test,expect} from './browser-fixtures.mjs';
 import fs from 'node:fs';
 import {historicalDate,weekBounds,formatDate,eventsInWeek} from '../js/date-utils.js';
 import catalog from '../content/editorial/catalog.json' with {type:'json'};
-import {features,eventHref} from './editorial-fixtures.mjs';
+import {features,eventHref,savedEditorialDate} from './editorial-fixtures.mjs';
 const objects=JSON.parse(fs.readFileSync(new URL('../data/artifacts.json',import.meta.url),'utf8'));
 
 test('month-level events remain discoverable in calendar view without inventing a day',async({page})=>{
@@ -35,8 +35,7 @@ test('every new feature and object renders readable content, valid images and in
 
 test('saved HTML contains the current build week and new library without JavaScript',async({browser,baseURL})=>{
  const context=await browser.newContext({baseURL,javaScriptEnabled:false});const page=await context.newPage();
- const manifest=new URL('../dist/release/release-manifest.json',import.meta.url);
- const asOf=process.env.PLAYWRIGHT_BASE_URL&&fs.existsSync(manifest)?JSON.parse(fs.readFileSync(manifest,'utf8')).editorialAsOf:catalog.buildAsOf;
+ const asOf=savedEditorialDate(catalog);
  const day=historicalDate(new Date(`${asOf}T12:00:00-06:00`));const selected=eventsInWeek(catalog.events,day);
  await page.goto('/this-week/');await expect(page.locator('[data-week-range]')).toContainText(formatDate(weekBounds(day).start));
  if(selected.length){await expect(page.locator('[data-week-days]')).toContainText(selected[0].title);await expect(page.locator('[data-week-empty]')).toHaveText('');}

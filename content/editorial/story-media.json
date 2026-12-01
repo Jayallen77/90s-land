@@ -817,5 +817,96 @@
     "eraNote": "The US women’s team at the White House on July 19, 1999, nine days after the final. Photograph by Ralph Alswang, preserved by the National Archives; this is a post-tournament reception.",
     "sha256": "d185ff148fda82eac0f825ee68fb86182f0360840178ab0e1d00a6b9fa89655d",
     "originalSha256": "7aa195650fc98d9fdd1d85e348c77f0e0eb96572f1cfc17e9d1865744b422c99"
+  },
+  "toy-story-one-frame-at-a-time": {
+    "kind": "image",
+    "src": "/assets/media/behind-the-screen/sparcstation-20.webp",
+    "width": 1440,
+    "height": 547,
+    "alt": "Beige Sun SPARCstation 20 with its low, flat case and model badge.",
+    "caption": "Sun SPARCstation 20, a 1994 model photographed by Logg Tandy in 2024. The photographer corrected the case color. Resized and set on white for 90s.land under CC BY-SA 4.0.",
+    "credit": "Logg Tandy",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SPARCstation_20_Front.webp",
+    "sourceIdentity": "https://commons.wikimedia.org/wiki/File:SPARCstation_20_Front.webp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "usageTerms": "Transparency composited onto white, resized and converted to WebP without cropping. Adaptation distributed under CC BY-SA 4.0.",
+    "reviewedAt": "2026-12-01",
+    "depictedSubject": "Beige Sun SPARCstation 20 with its low, flat case and model badge.",
+    "eraNote": "Sun SPARCstation 20, a 1994 model photographed by Logg Tandy in 2024. The photographer corrected the case color. Resized and set on white for 90s.land under CC BY-SA 4.0.",
+    "sha256": "85c0eb0f1caf6261f5dfc2ba3219d861af93fd6e9db5d26f5534d92f6ba9122f",
+    "originalSha256": "f644fed3f53ac69d54b859545901dd5429e1211da29a894f4c0f1a2ab896c31a",
+    "focalPoint": [
+      52,
+      51
+    ]
+  },
+  "the-memory-card-with-a-screen": {
+    "kind": "image",
+    "src": "/assets/media/behind-the-screen/dreamcast-vmu.webp",
+    "width": 1070,
+    "height": 1440,
+    "alt": "White Sega Dreamcast VMU with its cap off, showing the LCD, directional pad and buttons.",
+    "caption": "North American Sega Dreamcast VMU, cap removed. Reference photograph made in 2016.",
+    "credit": "Evan-Amos",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sega-Dreamcast-VMU.jpg",
+    "sourceIdentity": "https://commons.wikimedia.org/wiki/File:Sega-Dreamcast-VMU.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "usageTerms": "Resized and converted to WebP without cropping.",
+    "reviewedAt": "2026-12-01",
+    "depictedSubject": "White Sega Dreamcast VMU with its cap off, showing the LCD, directional pad and buttons.",
+    "eraNote": "North American Sega Dreamcast VMU, cap removed. Reference photograph made in 2016.",
+    "sha256": "386a1ba14458e9ed5c562f9163b1495a413ecae5ef4515bc504135c8d3bb76b6",
+    "originalSha256": "5258ac44e88102f62b47f978b1d8ee3f3f195bd3790f624a6077e19ffe3a207e",
+    "focalPoint": [
+      50,
+      55
+    ]
+  },
+  "napster-the-song-and-the-search": {
+    "kind": "image",
+    "visualType": "explanatory-diagram",
+    "src": "/assets/media/behind-the-screen/napster-search-and-transfer.png",
+    "width": 1280,
+    "height": 800,
+    "alt": "Listener submits a search to Napster, which indexes the sharer’s filenames. A separate line shows the audio file moving directly from sharer to listener.",
+    "caption": "Original diagram of Napster’s central filename index and direct audio transfer, based on the Ninth Circuit’s description.",
+    "depictedSubject": "Listener submits a search to Napster, which indexes the sharer’s filenames. A separate line shows the audio file moving directly from sharer to listener.",
+    "sourceIds": [
+      "dec-napster-opinion"
+    ],
+    "credit": "90s.land",
+    "sourceUrl": "https://90s.land/credits/#original-diagrams",
+    "sourceIdentity": "90s.land:original-diagram:napster-search-and-transfer",
+    "license": "Original 90s.land artwork",
+    "licenseUrl": "https://90s.land/credits/#original-diagrams",
+    "usageTerms": "Original artwork created for 90s.land. Historical evidence appears in linked sources.",
+    "eraNote": "Original diagram of Napster’s central filename index and direct audio transfer, based on the Ninth Circuit’s description.",
+    "reviewedAt": "2026-12-01",
+    "sha256": "d5e98a37a1a95aef723faf479c0a1e9a12ffde3b3b18a8287a785a6168f45dc2"
+  },
+  "the-wnbas-first-saturday": {
+    "kind": "image",
+    "visualType": "explanatory-diagram",
+    "src": "/assets/media/behind-the-screen/wnba-inaugural-score.png",
+    "width": 1280,
+    "height": 800,
+    "alt": "June 21, 1997, Great Western Forum. Final: New York Liberty 67, Los Angeles Sparks 57. First basket: Penny Toler, Los Angeles.",
+    "caption": "Original score graphic for the WNBA’s June 21, 1997 opener at the Great Western Forum. Penny Toler scored first for Los Angeles. New York won 67–57.",
+    "depictedSubject": "June 21, 1997, Great Western Forum. Final: New York Liberty 67, Los Angeles Sparks 57. First basket: Penny Toler, Los Angeles.",
+    "sourceIds": [
+      "dec-wnba-timeline",
+      "dec-wnba-broadcast"
+    ],
+    "credit": "90s.land",
+    "sourceUrl": "https://90s.land/credits/#original-diagrams",
+    "sourceIdentity": "90s.land:original-diagram:wnba-inaugural-score",
+    "license": "Original 90s.land artwork",
+    "licenseUrl": "https://90s.land/credits/#original-diagrams",
+    "usageTerms": "Original artwork created for 90s.land. Historical evidence appears in linked sources.",
+    "eraNote": "Original score graphic for the WNBA’s June 21, 1997 opener at the Great Western Forum. Penny Toler scored first for Los Angeles. New York won 67–57.",
+    "reviewedAt": "2026-12-01",
+    "sha256": "24ba119e9ac1850c7ec806e3436b512796960c03d69db973b3a2dccf9b21c178"
   }
 }

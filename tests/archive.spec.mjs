@@ -1,11 +1,9 @@
 import { test, expect } from './browser-fixtures.mjs';
 import AxeBuilder from '@axe-core/playwright';
 import catalog from '../content/editorial/catalog.json' with { type: 'json' };
-import fs from 'node:fs';
 import {historicalDate,eventsInWeek} from '../js/date-utils.js';
-import {eventHref} from './editorial-fixtures.mjs';
-const releaseManifest=new URL('../dist/release/release-manifest.json',import.meta.url);
-const savedAsOf=process.env.PLAYWRIGHT_BASE_URL&&fs.existsSync(releaseManifest)?JSON.parse(fs.readFileSync(releaseManifest,'utf8')).editorialAsOf:catalog.buildAsOf;
+import {eventHref,savedEditorialDate} from './editorial-fixtures.mjs';
+const savedAsOf=savedEditorialDate(catalog);
 const juneCount = catalog.events.filter(e => e.date.startsWith('1996-06')).length;
 const savedWeekCount = eventsInWeek(catalog.events,historicalDate(new Date(`${savedAsOf}T12:00:00-06:00`))).length;
 

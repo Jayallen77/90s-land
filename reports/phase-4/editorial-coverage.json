@@ -8,13 +8,13 @@
     "games": 42,
     "culture": 19
   },
-  "stories": 41,
+  "stories": 45,
   "storiesByCategory": {
     "tech": 10,
-    "games": 10,
-    "music": 10,
-    "movies-tv": 4,
-    "culture": 7
+    "games": 11,
+    "music": 11,
+    "movies-tv": 5,
+    "culture": 8
   },
   "months": {
     "1990-02": 1,
@@ -367,6 +367,6 @@
     }
   ],
   "errors": [],
-  "reviewedMedia": 109,
+  "reviewedMedia": 111,
   "gameShelfEntries": 12
 }

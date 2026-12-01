@@ -19,6 +19,20 @@
         "rio-pmp300",
         "tr-909"
       ]
+    },
+    {
+      "id": "20261201-behind-the-screen",
+      "introducedAt": "2026-12-01",
+      "storyIds": [
+        "toy-story-one-frame-at-a-time",
+        "the-memory-card-with-a-screen",
+        "napster-the-song-and-the-search",
+        "the-wnbas-first-saturday"
+      ],
+      "objectIds": [
+        "dreamcast-vmu",
+        "sparcstation-20"
+      ]
     }
   ]
 }

@@ -1,4 +1,4 @@
-<!-- story: {"id": "same-time-next-week", "title": "When television had a schedule", "category": "movies-tv", "summary": "Cartoon mornings, SNICK, weekly episodes, and the VHS recordings that let a household rearrange the broadcast day.", "art": "crt-television", "objectIds": ["crt-television", "vhs-tape"], "sourceIds": ["polish-snick", "new-snick-history", "phase2-rugrats-premiere", "phase2-friends-premiere", "phase2-er-premiere", "sprint-snick-schedule"], "topics": ["animation", "tv", "vhs"], "publishedAt": "2026-09-27", "updatedAt": "2026-11-05", "relatedStoryIds": ["after-school-on-trl"]} -->
+<!-- story: {"id": "same-time-next-week", "title": "When television had a schedule", "category": "movies-tv", "summary": "Cartoon mornings, SNICK, weekly episodes, and the VHS recordings that let a household rearrange the broadcast day.", "art": "crt-television", "objectIds": ["crt-television", "vhs-tape"], "sourceIds": ["polish-snick", "new-snick-history", "phase2-rugrats-premiere", "phase2-friends-premiere", "phase2-er-premiere", "sprint-snick-schedule", "dec-wnba-timeline", "dec-wnba-broadcast"], "topics": ["animation", "tv", "vhs"], "publishedAt": "2026-09-27", "updatedAt": "2026-12-01", "relatedStoryIds": ["after-school-on-trl", "the-wnbas-first-saturday"]} -->
 
 ## Saturday had an eight-o’clock doorway
 
@@ -26,6 +26,12 @@ Friends and ER arrived in 1994 with another kind of appointment. A new episode e
 A repeat or a friend’s account might fill a gap, but neither was guaranteed to arrive at the moment you wanted it. Being caught up meant more than knowing that a series existed. It meant being ready for the discussion that happened after a particular broadcast.
 
 That shared timing did not require every household to watch the same thing. It gave each audience a recognizable “afterward.” A favorite show could lend its name to a recurring piece of the week.
+
+## Live sport had a different clock
+
+The [first WNBA game](/stories/the-wnbas-first-saturday/) on June 21, 1997 put a live contest on the same household screen as a carefully timed block like SNICK. Penny Toler’s first basket came with 19:01 left in the half. That timestamp belongs to the game clock. It doesn’t tell a viewer when to set a recorder or how long the broadcast will run.
+
+An episode has a planned running time. A broadcast of a game has stoppages, a halftime and the possibility of overtime. On a recording you wanted to keep, allocating extra tape could be the difference between getting the final score and cutting away during the last possession.
 
 ## The VHS timer was a second schedule
 

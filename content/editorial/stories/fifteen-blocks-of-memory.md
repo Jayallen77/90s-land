@@ -1,4 +1,4 @@
-<!-- story: {"id": "fifteen-blocks-of-memory", "title": "Fifteen blocks of somebody’s life", "category": "games", "summary": "The disc held the game. The memory card held your summer.", "art": "playstation-hardware", "objectIds": ["memory-card", "playstation-hardware"], "sourceIds": ["ps-memory", "playstation-history", "polish-ps-history", "sprint-gt-manual", "sprint-ff7-package"], "topics": ["consoles", "rpg"], "publishedAt": "2026-09-27", "updatedAt": "2026-11-05", "relatedStoryIds": ["the-demo-disc-evening", "carrying-files-home"]} -->
+<!-- story: {"id": "fifteen-blocks-of-memory", "title": "Fifteen blocks of somebody’s life", "category": "games", "summary": "The disc held the game. The memory card held your summer.", "art": "playstation-hardware", "objectIds": ["memory-card", "playstation-hardware", "dreamcast-vmu"], "sourceIds": ["ps-memory", "playstation-history", "polish-ps-history", "sprint-gt-manual", "sprint-ff7-package", "dec-vmu-manual", "dec-sonic-manual"], "topics": ["consoles", "rpg"], "publishedAt": "2026-09-27", "updatedAt": "2026-12-01", "relatedStoryIds": ["the-demo-disc-evening", "carrying-files-home", "the-memory-card-with-a-screen"]} -->
 
 ## The disc held the game. This held your place.
 
@@ -34,3 +34,9 @@ That distinction separates an original save from an emulator’s save state, whi
 Borrowing a disc and carrying your progress were two different errands. At a friend’s compatible PlayStation, your own card could bring your saved history into another copy of the game. Region and software compatibility still mattered; a file’s existence did not guarantee that every edition would load it.
 
 The [memory-card object file](/archive/objects/memory-card/) shows the connector and the accessory itself. The console explains where it lived. The card explains why you checked your pocket before leaving the house—and why deleting somebody else’s save was a decision that required an actual conversation.
+
+## The next memory card could leave the console
+
+On a Dreamcast, a compatible game could send an image to the screen in the [Visual Memory Unit](/archive/objects/dreamcast-vmu/). Sega’s standard unit advertised 200 available blocks and could take a compatible mini-game out of the controller. The PlayStation card’s 15 blocks and the VMU’s 200 describe each system’s file space. The numbers are useful when choosing saves for that particular card. They don’t compare capacity by themselves or imply that the cards fit the same hardware.
+
+Compare the two worked budgets. In [Sonic Adventure’s VMU example](/stories/the-memory-card-with-a-screen/), the space needed to send a Chao out of its garden is a good deal larger than the space needed to record game progress. Sega made room for a new use of the memory card and gave the player another reason to keep an eye on free space.
